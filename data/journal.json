@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T03:29:11.146061+00:00",
+ "maj": "2026-11-30T15:34:38.050840+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85111",
+    "titre": "Keleier ar vro d'al Lun 30 a viz Kalan-Gouiañv 2026",
+    "date": "2026-11-30T08:21:51+00:00",
+    "audio": "https://api.radios.bzh/assets/3031c26a-90e9-4814-a5d2-734a8723079a.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-man.\nTregontvet Saloñs Levrioù Pluguen e oa an dibenn sizhun-mañ. Ur saloñs levrioù liesyezhek eo, troet àr al lennegezh evit ar yaouankiz.\nKalz a vrezhonegerion a za da glask levrioù evit ho bugale eno. Hag ouzhpenn standoù levrioù a oa kinniget : sonadegoù, un abadenn margodennoù, atalieroù arzoù-kaer pe c'hoazh lennadennoù evit ar vugale a oa kinniget ivez...\nAnnaig Rouxel a gemera perzh e aozadur ar saloñs. Eviti eo a-bouez diskouez d'ar vugale e c'heller bout maget get meur a sevenadur.\nUr reportaj get Metig Jakez-Vargas. \nTan pe « Kok » er yezh tsotzil maya, setu al levr a zo bet laket àr wel eno.\nUr levr dibar, skrivet e brezhoneg get Maelenn Bernard ha he c’hamaladez maya Martina Diaz Perez, he deus bevet ur prantad kriz ag istor ar Zapatisted en Chiapas, ur rannvro a Mec'hiko.\nMuioc'h a zisplegadennoù àr ar raktres get Maelenn Bernard hag an dresourez Anna Duval-Gwennog, doc'h mikro Metig Jakez-Vargas.\nDa glevet ivez en doereioù:\n-Distroet eo an tu dehoù e penn bro Spagn.\n-Harz-labour hollek ha manifestadegoù a vo àrc’hoazh evit kresk ar goproù.\n-Reuz a zo bet e Biarritz disadorn da geñver friko ar C’hanon français.\n-Poblañs Kemperle n'eus votet \"Ya\" er referendom àr ar c’hameraioù evezhiañ.\n-Un tolpadeg a oa e Mur disadorn a-enep d’an tourioù-avel."
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85046",
     "titre": "Keleier ar vro d'ar Gwener 27  a viz Du 2026",
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/81780a41-e92e-48ce-a0bd-c7619f5dd81d.mp3",
     "duree": null,
     "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\n5400 dañserez ha dañser 'ba fest-noz Yaouank!\nDisadorn e oa fest-noz brasañ Breizh, setu e oa miliadoù a dud a oa bodet ba sal ar Frankiz e Roazhon evit Fest Noz Yaouank evit kaout tro da welet strolladoù pennañ sonerezh Breizh ‘vel Fleuve, Dixit pe Ndiaz. Ur roll a arzourien noa desachet an dud d’ar fest-noz ha lakaet anezho da zañsal betek tost peder eur beure. penaos eo tremenet an traoù war blas gant an dañserien pe an arvesterien ? Selaouomp diouzhtu Awen Charlez ha Bleuenn ... Ur reportaj gant Anton Burel.\nN'Diaz ' neus kinniget e album nevez da geñver fest-noz Yaouank!\nLeun chouk e oa nozvezh Fest-noz Yaouank disadorn, desachet e oa bet an dud gant an arzourien a oa bet programmet kement ha ma ne chome plas ebet da werzhañ war blas adalek ur serten eur. E-mesk ar strolladoù neus graet berzh war al leurenn e oa ‘Ndiaz a oa deuet da ginnig e pedervet bladenn Eurioù Gwenn embannet gant Paker prod. Guest star oa bet pedet gantañ evit dont da seniñ pe da ganañ gant sonerien Ndiaz, Selaouomp diouzhtu Yann Le Corre ezel deus ar strollad. Emañ gant Anton Burel.\nHa da selaou ouzhpenn 'bar c'heleier:\nAr c'hwec'hvet devezh stourm sokial 'oa dalc'het disadorn: 5000 manifestour c'hoazh 'ba Roazhon ha 'ban Naoned\n300 manifestour o vanifestiñ ouzh al labourioù evit kenderc'hel da sevel 11 km a RN 164\nSerret eo ti gwilioudiñ Ospital Landerne evit an eil gwech ar miz mañ\nSalud nazi, pozioù gouenelour, poltred ur bugel noaz: danvez un enklask kaset gant le Parisien 'ba ur skol da stummañ ofiserien Polis\nCop 32: disoc'h eo ha 'neus bet sinet emglev ebet\n99% eus douaroù Gaza zo saotret gaozen d'ar brezel"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/84874",
-    "titre": "Keleier ar vro d'ar Gwener 20 a viz Du 2026",
-    "date": "2026-11-20T08:48:03+00:00",
-    "audio": "https://api.radios.bzh/assets/573369be-e17d-40ed-b4f8-0367e7d07a6e.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nAr Stroll Less beton zo o vont da vanifestiñ 'ba Mur\nKalzig eo bet daleet al labourioù war an RN 164, an hent bras e kreiz ar vro. E 1969 e oa bet prometet an hent-se gant ar Jeneral de Gaulles ha n'eo ket achu c'hoazh sevel anezhañ penn-da-benn, etre Kastellin ha Roazhon. Dek vloaz 'zo bremañ eo aet fonnusoc'h an traoù memestra. Ar bloaz paseet e oa achuet sevel ul lodenn all e-kichenn Merdrigneg. Bremañ ne chom nemet ur seksion ken, hini Gwerledan, etre Kaorel ha Sant Karadeg. Met pemzekteiz 'zo eo komañset al labourioù ha krog pilañ ar gwez war vord an hent. Ur strollad tud a zo en em vodet tri bloaz 'zo evit klask enebiñ ouzh ar projed-se, Collectif Less' Béton e anv. Gantañ e vo graet un tamm manifestadeg a-benn disadorn da 2e e Mur, e-kichenn pont ar Goleron. Matthieu Appriou, mouezh vrezhonek Less' Béton, aterset gant Benjamin Bouard.\nDouaroù dindan ar statud ENS 'ba Sant-Malou zo lakaet dindan pestisisdoù\nE Bro-Frañs e vez kavet andreadoù a vez graet Espaces Naturels Sensibles deuzhouto, pe ENS. Takadoù naturel protejet int : koadeier, lanneier, geunioù pe c'hoazh tevennoù peurvuiañ. Lod a zo bet prenet gant an departamantoù ha d'an departamantoù eo d'ober war o zro atav. E Bro Sant-Malo 'vez kontet war-dro 600 hektar douaroù klaset e-giz ENS hag ar pep brasañ a vez labouret gant labourerien-douar. Pezh eo, ouzhpenn an tri-c'hard deuzhouto ne labouront ket e bio mod ebet ha pestisidoù a vez taolet ur bern war-c'horre o douaroù. An dra-se a zo bet diskuzhet gant ar media enklask breton Splann n'eus ket pell zo. Selaouomp Juliette Cabaço-Roger, asambles gant Benjamin Bouard. Ganti eo bet skrivet ar pennad-skrid diwar-benn an afer-se.\nArvestomp! Festival kentañ ar c'hoariva e brezhoneg zo 'ba Lesneven\nBodañ strolladoù c’hoariva, bodañ ar re a ya d’ober bed ar c’hoariva e brezhoneg da gomz asambles ha diskouezh emañ an dud o krouiñ pezhioù c’hoariva e brezhoneg… Sed aze ‘pezh ‘vo graet adalek fenoz ‘ba Lesneven. Kroet zo bet ur festival war ar c’hoariva anvet « Arvestomp ! »… Displegadennoù gant Maiwenn Prigent, zo kenurzhierez ar festival anezhi, ha Maxime an Ostis eus strollad ar Vro Bagan. Emaint gant Erwan Blanchard.\nHa da selaou ouhzpenn 'bar c'heleier:\nPoltridi liseidi Lise Diwan Karaez etre daouarn ar polis\nAn Ekoljisted gant LFI evit an dilennadegoù prezidant?\nHakeem Jeffries 'vo prezidant kentañ zo du e groc'hen Kambr an dileuridi 'ba USA\nManifestadegoù ouzh ar vuhez re ger 'vo 'ba seizh bro European hudu ha warc'hoazh\nAfer Michel Zecler: etre 4 ha 6 vloaz toull-bac'h gant ar boliserien 'neunt gwallgaset 'nañ"
    }
   ]
  },
@@ -79,28 +79,28 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
-    "id": "318ff1d7-1576-4c93-a2a8-4b6e34897938",
-    "titre": "E brezhoneg - Une charte proposée par des artistes bretons pour défendre la diffusion des musiques créées en Bretagne",
-    "date": "2026-11-27T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/48b3e0d4-42d6-48e9-b4b3-bfb2f37c18f0/27164-27.11.2026-ITEMA_24769139-2026B51954S0331-NET_29A_1E75B3AB-A2BD-41F9-A45F-2861557E4D58-21-f0cc04643853f1b0e6e3cbd9dcdfc158.mp3",
-    "duree": 138,
-    "texte": "durée : 00:02:18  - Mont 'ra war-raok labour arzourien Breizh evit ma 'vefent klevet muioc'h er vro. Bloaz 'zo rik e oa bet roet lañs d'ul labour preder gant Brieg Guerveno ha tud all, a-benn skignañ anezhe er stalioù hag e lec'h all a-hed ar bloaz. Ur gevredigezh o deus bet krouet hag ur garta savet gante nevez 'zo. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+    "id": "c3c0d1b8-dc3b-4c2d-bef6-5fc4aba89c75",
+    "titre": "E brezhoneg - Les agriculteurs cherchent des solutions face à la prolifération de sangliers dans le Finistère",
+    "date": "2026-11-30T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/56438c77-0bc9-4ca4-95ca-d21775a80c94/27164-30.11.2026-ITEMA_24773382-2026B51954S0334-NET_29A_38DFC81A-7AD5-42F5-BA03-627624EF5EE5-21-e218205ae7a7497bc6c06cbcdfb3f435.mp3",
+    "duree": 113,
+    "texte": "durée : 00:01:53  - Muioc'h mui a voc'h gouez zo er vro, pa 'seller ouzh ar sifroù eo anat ar c'hresk-se : e-tro 300 pemoc'h gouez 'oa bet lazhet e Penn ar Bed 10 vloaz 'zo. War-dro 6 300 war lene. Hag ez eus muioc'h a zistruj e parkerier war ar memes tro, neuze emañ al labourerien-douar o klask diskoulmoù. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    },
    {
-    "id": "575a4882-75a7-4331-af3f-e9984da81f98",
-    "titre": "E brezhoneg - Dastum appelle aux dons pour \"garder la mémoire d'un peuple et d'une culture\"",
-    "date": "2026-11-26T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/be439524-4986-410c-a64f-166e47e56f7e/27164-26.11.2026-ITEMA_24767460-2026B51954S0330-NET_29A_BB89578A-F86A-42A3-9D43-1B8E3890B3F4-21-6d1a6c36933b1ae89eda29db5e223565.mp3",
-    "duree": 127,
-    "texte": "durée : 00:02:07  - Piv a c'hell sikour Dastum ?  Ur galv d'ar roadennoù zo bet lañset en dro gant ar gevredigezh. Berr eo ar peurriñ ganti pa zigresk ar yalc'hadoù publik. Dic'hopret oa bet ar rener en nevez amzer evit espern arc'hant met n'eo ket trawalc'h. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+    "id": "a4c063ed-1a53-4658-a79a-bd124681d4e9",
+    "titre": "E brezhoneg - \"Un grand choc\", les parents des lycéens de Diwan appellent à manifester après la saisie du trombinoscope",
+    "date": "2026-11-29T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/deb8e12a-b3de-460e-bb61-fc85a3d12917/27164-29.11.2026-ITEMA_24772171-2026B51954S0333-NET_29A_D43ADAA1-F2E6-4BD7-95A6-540ED5EE9A96-21-fbe768e882d90503a50b96d06b2f75d5.mp3",
+    "duree": 123,
+    "texte": "durée : 00:02:03  - Feuket bras eo tud liseidi Diwan Karaez peogwir eo bet tapet poltredaoueg an holl liseidi gant an archerien, da geñver un enklask e-kerzh luskad ar re yaouank. Ur galv da vanifestiñ d'ar Sadorn 5 a viz Kerzu e Karaez zo bet savet gante. Ha goulenn 'reont groñs e vefe rentet tout an titouroù. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    },
    {
-    "id": "8c8a5f72-bb5b-4fde-add3-1ec40e5eb8b2",
-    "titre": "E brezhoneg : La santé mentale des agriculteurs en Bretagne mise à mal par cette année difficile",
-    "date": "2026-11-25T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/37a6e373-f0fe-4175-9a77-e1e02b6001e8/27164-25.11.2026-ITEMA_24766039-2026B51954S0329-NET_29A_E4ADB0DD-408D-4427-9B8E-958787965B87-21-9006e95b0fc4dfb7c6ca09d13f32b2e9.mp3",
+    "id": "4037bfe7-7cda-4bc3-9bbf-5f35627dd8bb",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-11-28T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/02e0c196-c53e-47d5-ad2f-3f83509bc72d/27164-28.11.2026-ITEMA_24771350-2026B51954S0332-NET_29A_243F8807-0321-4930-8C88-928DF610163A-21-979dbb4e4dbeba815fec5a1348774ec0.mp3",
     "duree": 127,
-    "texte": "durée : 00:02:07  - Da ziwall a zo gant spered ar beizanted er mare-mañ, er bloazh 2026, pa 'vez diaes ar jeu gant kalz anezhe ablamour d'an amzer-sec'h a zo dibaoe mizioù. Kudennoù all a bep seurt a zo, evit ar broduerien legumaj hag an desaverien chatal ivez. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+    "texte": "durée : 00:02:07 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
