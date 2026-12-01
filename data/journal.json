@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T15:34:38.050840+00:00",
+ "maj": "2026-12-01T06:56:42.920943+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "cad2aff9-4ba9-4300-944f-c58de556b8ac",
+    "titre": "E brezhoneg - L'édition en langue bretonne reste fragile, un an et demi après la liquidation de Coop Breizh",
+    "date": "2026-12-01T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a1690448-7b7a-4476-a389-aaeca253d998/27164-01.12.2026-ITEMA_24773915-2026B51954S0335-NET_29A_12530933-E62E-46C6-A70D-BD08A578CC2F-21-f7d490be06bd859d0d10f846b1b0d91c.mp3",
+    "duree": 125,
+    "texte": "durée : 00:02:05  - Bed an embann e brezhoneg a chom bresk a-walc'h, goude freuz-stal Koop Breizh bloaz hanter 'zo. Un taol fall tre e oa evit an embannerien hag ar skrivagnerien a labour e yezh ar vro. Kalzig anezhe 'oa bodet e Pluguen, e-kichen Kemper, d'an 28 ha 29 a viz Du e gouel al levrioù evit ar re yaouank. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "c3c0d1b8-dc3b-4c2d-bef6-5fc4aba89c75",
     "titre": "E brezhoneg - Les agriculteurs cherchent des solutions face à la prolifération de sangliers dans le Finistère",
     "date": "2026-11-30T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/deb8e12a-b3de-460e-bb61-fc85a3d12917/27164-29.11.2026-ITEMA_24772171-2026B51954S0333-NET_29A_D43ADAA1-F2E6-4BD7-95A6-540ED5EE9A96-21-fbe768e882d90503a50b96d06b2f75d5.mp3",
     "duree": 123,
     "texte": "durée : 00:02:03  - Feuket bras eo tud liseidi Diwan Karaez peogwir eo bet tapet poltredaoueg an holl liseidi gant an archerien, da geñver un enklask e-kerzh luskad ar re yaouank. Ur galv da vanifestiñ d'ar Sadorn 5 a viz Kerzu e Karaez zo bet savet gante. Ha goulenn 'reont groñs e vefe rentet tout an titouroù. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "4037bfe7-7cda-4bc3-9bbf-5f35627dd8bb",
-    "titre": "Keleier : Ar reportaj",
-    "date": "2026-11-28T06:32:00+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/02e0c196-c53e-47d5-ad2f-3f83509bc72d/27164-28.11.2026-ITEMA_24771350-2026B51954S0332-NET_29A_243F8807-0321-4930-8C88-928DF610163A-21-979dbb4e4dbeba815fec5a1348774ec0.mp3",
-    "duree": 127,
-    "texte": "durée : 00:02:07 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
