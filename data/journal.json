@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T06:56:42.920943+00:00",
+ "maj": "2026-12-02T05:50:53.944632+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85150",
+    "titre": "Keleier ar vro d'ar Meurzh 01 a viz Kerdu 2026",
+    "date": "2026-12-01T08:02:18+00:00",
+    "audio": "https://api.radios.bzh/assets/2483853c-7223-482e-8182-987c4d91da42.mp3",
+    "duree": null,
+    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nEuzkarreg, yezh ofisiel 'ba Ipparalde: 7500 manifestour 'ba Baiona \nNevez zo e oa bet ur vanifestadeg vras e Baiona evit ma vefe an Euskareg yezh kenofisiel en Iparralde pe Bro Euskal an Hanternoz. Galvet e oa bet ar vanifestadeg gant Euskal Konfederazioa pe Kengevredad Euskal a vod kevredigezhioù a labour war dreuzkas an euskareg, e mesk ar c’hevredigezhioù a zo ezel deus ar c’hengevredad-mañ ez eus Seaska, ar skolioù en euskareg dre soubidigezh hag AEK a zesk euskareg d’an oadourien. Dalc’het e oa bet en ur c’henarroud diaez evit an euskareg : kenderc’hel a ra an niver a euskaregerien da zigreskiñ hag eo stanket an traoù ba ofis publik an euskareg. Setu d’ar sadorn 21 a viz e oa bet dalc’het ar vanifestadeg ha neus graet berzh, 7500 den o deus manifestet evit an euskareg ken ofisiel ha gellout bevañ en Euskareg en Iparralde, selaouomp diouzhtu Sebastien Castet mouezh aotreet an Euskal Konfederazioa ... Ur pennad-kaoz gant Anton Burel. Advouezhiet eo gant Benjamin Bouard.\n[Stal.bzh] (http://Stal.bzh) 'neus diorrenet un arload!\nAr bajenn-se a oa dija moiand ober geti àr an urzhiataer, ha bremañ eo daet maez stumm un arload, pe un appli. Aesoc’h eo neuze da implij àr ar pellgomzerioù hezoug ha pa vehe get Android pe get Apple. Krouet e oa bet [Stal.bzh] (http://Stal.bzh) get Mignoned ar brezhoneg e 2019 evit lakaat àr wel ar brezhoneg e bed an ekonomiezh. Jenovefa Rosmorduc gopradez ar gevredigezh a ginniga an arload. Emañ gant Korentin Bagot e RBG.\nHa da selaou ouzhpenn 'bar c'heleier:\nPemp bloaz toull-bac'h gant Nicolas Sarkozy!\nEmili Koenig, an djihadistez eus Breizh, 'chomo 16 vloaz 'bar prizon\nUn devezh luskad sokial 'vo hudu 'ba Breizh ha 'ba Frañs\nSoutenet eo implijidi ti gwilioudiñ Landerne\nAr polis a gendalc'h da serriñ tud 'noant kemeret perzh 'bar vanifestadeg d'ar 17 a viz Du\nMilizag SP-Pariz SG ha Lannuon FC-Le Mans FC da geñver Kip Bro-C'hall d'an 19 pe d'an 20 a viz Kerdu"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85111",
     "titre": "Keleier ar vro d'al Lun 30 a viz Kalan-Gouiañv 2026",
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/27d90dc6-fdda-441c-aaae-87b7e03260c8.mp3",
     "duree": null,
     "texte": "Gant Benjamin Bouard eo bet embannet ar c'heleier ar mintin-mañ.\nSikour evit ur familh balestinian\nBloaz 'zo e oa deuet Yaser Al Rayyez, ur palestinian yaouank eus Gaza, da repuiñ da Gonk-Kerne. Degemeret eo bet gant ur familh eus ar vro. Abaoe emañ-hi o klask an tu da lakaat Arafat, an tad, da zont da Vreizh da vezañ soagnet. Met da zigentañ vo dav rastellañ 42 000 euroioù da baeañ frejoù an ospital. Selaouoùp Anthony Le Crom, eus komite skoazell ar familh Al Rayyez.\nUn atersadenn gant Metig Jakez-Vargas.\nKavet 'zo bet un ti da gKLT e Montroulez !\nDigwener e oa bet digoret Ti ar Vro Montroulez ! Ur batis eus ar re vravañ, da zegemer KLT hag an 29 kevredigezh all zo e-barzh. Ur milion a eurioù a zo bet postet evit an dra-se ha kaset eo bet ar projed-mañ gant Jean-Paul Vermot, maer Montroulez ha prezidant kumuniezh Bro Montroulez. Selaouomp Catherine Milin ha Jo Kalvez.\nUn atersadenn gant Erwan Blanchard.\nHa da glevet er c'heleier ivez :\nGwashaet eo an traoù d'ar merc'hed en Afghanistan c'hoazh.\nArmoù gall bet kavet etre daouarn trafikourien-aour er Surinam.\nTud-ar-veaj zo tamallet dezho bezañ lakaet tren Cléon da zirailhañ e miz-Gwengolo\nKomañset eo Bodadeg vras an AMF.\nHag a bosto Cyril Hanouna arc'hant e kleub War-Raok Gwengamp ?"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/84905",
-    "titre": "Keleier ar vro d'al Lun 23 a viz Du 2026",
-    "date": "2026-11-23T08:11:56+00:00",
-    "audio": "https://api.radios.bzh/assets/81780a41-e92e-48ce-a0bd-c7619f5dd81d.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\n5400 dañserez ha dañser 'ba fest-noz Yaouank!\nDisadorn e oa fest-noz brasañ Breizh, setu e oa miliadoù a dud a oa bodet ba sal ar Frankiz e Roazhon evit Fest Noz Yaouank evit kaout tro da welet strolladoù pennañ sonerezh Breizh ‘vel Fleuve, Dixit pe Ndiaz. Ur roll a arzourien noa desachet an dud d’ar fest-noz ha lakaet anezho da zañsal betek tost peder eur beure. penaos eo tremenet an traoù war blas gant an dañserien pe an arvesterien ? Selaouomp diouzhtu Awen Charlez ha Bleuenn ... Ur reportaj gant Anton Burel.\nN'Diaz ' neus kinniget e album nevez da geñver fest-noz Yaouank!\nLeun chouk e oa nozvezh Fest-noz Yaouank disadorn, desachet e oa bet an dud gant an arzourien a oa bet programmet kement ha ma ne chome plas ebet da werzhañ war blas adalek ur serten eur. E-mesk ar strolladoù neus graet berzh war al leurenn e oa ‘Ndiaz a oa deuet da ginnig e pedervet bladenn Eurioù Gwenn embannet gant Paker prod. Guest star oa bet pedet gantañ evit dont da seniñ pe da ganañ gant sonerien Ndiaz, Selaouomp diouzhtu Yann Le Corre ezel deus ar strollad. Emañ gant Anton Burel.\nHa da selaou ouzhpenn 'bar c'heleier:\nAr c'hwec'hvet devezh stourm sokial 'oa dalc'het disadorn: 5000 manifestour c'hoazh 'ba Roazhon ha 'ban Naoned\n300 manifestour o vanifestiñ ouzh al labourioù evit kenderc'hel da sevel 11 km a RN 164\nSerret eo ti gwilioudiñ Ospital Landerne evit an eil gwech ar miz mañ\nSalud nazi, pozioù gouenelour, poltred ur bugel noaz: danvez un enklask kaset gant le Parisien 'ba ur skol da stummañ ofiserien Polis\nCop 32: disoc'h eo ha 'neus bet sinet emglev ebet\n99% eus douaroù Gaza zo saotret gaozen d'ar brezel"
    }
   ]
  },
