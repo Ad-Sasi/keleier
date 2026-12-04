@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T07:35:09.148532+00:00",
+ "maj": "2026-12-04T06:51:12.967640+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85232",
+    "titre": "Keleier ar vro d'ar Yaou 3 a viz Kerzu 2026",
+    "date": "2026-12-03T08:39:22+00:00",
+    "audio": "https://api.radios.bzh/assets/669aa676-3667-408c-b86c-ea2c0f999d22.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\nEn arvar emañ skol Diwan Lesneven\n20 000 euro a ra diouer d’ar skol evit gellout klokaat ur budjed a 120 000 euro ar bloaz. Ha prestik n’hallo ket ar skol paeañ an holl gargoù zo war he chouk : feurm ar savadurioù, goproù an implijiadezed ha kement zo. ‘Ba Diwan Lesneven eo 70 bugel zo skoliataet eus ar skol-vamm betek ar skol gentañ derez. Muioc’h a displegadennoù gant Nadia Broto zo renerez ha skolaerez.\nSinet eo bet ar garta Ya d’ar brezhoneg gant Wok‘n Breizh, ur preti boued Breizh hag Azia e kreiz-kêr Roazhon.\nGanet eo ar preti Wok’n Breizh e Komborn e 2022 hag emañ e Roazhon abaoe 2025. Divizet neus Jeremy Chapron a zo e penn ar preti sinañ ar garta Ya d’ar Brezhoneg evit lakaat war wel hor yezh en e breti. Selaouomp diouzhtu Elora Rivières a zo kargadez a ziorren e Ofis Publik ar Brezhoneg\nHa da glevet ivez er c'heleier : \n- 24 den a zo marvet dec'h e Ukren\n- Daou derez ouzhpenn d'an temperadurioù rak-industriel a zo bet e miz Du\n- Barnet e oa prezidant kozh kambr breizhat micherioù an artizaned dimeurzh evit harellerezh seksel\n- Daveennoù personel 10 000 tiegezh eus Kemper a zo bet laeret da heul ur siber-tagadenn\n- Reuz a zo ur wech ouzhpenn tro-dro d'ar festival Hellfest er prud'hommes\n- Diskoachet en deus an Erer Kozh ul lodenn vat deus e frogramadur"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85192",
     "titre": "Keleier ar vro d'ar Merc'her 02 a viz-Kerzu 2026",
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/78fd0f1c-ca56-4760-872c-b5613425a494.mp3",
     "duree": null,
     "texte": "kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\nSerret e vo ti gwilioudiñ Landerne beket an 3 a viz Genver\nN’eo ket ar wech kentañ c’hoarvez kement all e ospital Ferdinand-Grall. Serret eo bet evit prantadoù berr dija 'blam d’an diouer a implijidi. Anna Madeg zo sañset gwilioudiñ e Landerne ‘benn miz C’hwevrer, gant ma chomo digor an ti gwilioudiñ…\nPeseurt efedoù o deus ar radioioù war an endro ?\nEya, o radioioù kevredigezh bihan zoken o deus efedoù war an endro. Setu ar pezh a vez laket war wel gant « Ondes Durables » : ur studiadenn a zo bet embannet gant ar C'HORLAB hag ar FRAP (Kevredadoù ar radioioù kevredigezel e Breizh hag e Broioù-al-Liger). Mont da atersiñ unan bennak, lakaat sevel ur peul-skignañ, produiñ un abadenn ha skignañ anezhi : tout an traoù-se o deus un efed war an endro. Muioc'h da c'hoût gant Padrig Féroc, rener Radio Kreiz-Breizh.\nHa da glevet ivez er c'heleier : \n- Gervel a ra an ABU da deurel ple ouzh an torfedoù spontus a lak Israel ar balestinianed da c'houzañv\n- Poan en deus an c'hentañ ministr Israelian nevez da sevel ur gouarnamant\n- 25 ostaj a zo bet trapet dimeurzh e kêr Cartagena e Colombia, en ur gourmac'had\n- Dilennet eo bet David Lisnard, Maer Cannes, e penn kevredigezh maered Frañs\n- Gervel a ra gopridi an deskadurezh uhel koulz hag ar boliserien d'ober harz-labour hiziv\n- Ha gellout a raio an uzin Nobel Sport brasaat e Pont-ar-Veuzenn?"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/84968",
-    "titre": "Keleier ar vro d'ar Merc'her 25 a viz Kalan-gouiañv 2026",
-    "date": "2026-11-25T08:03:43+00:00",
-    "audio": "https://api.radios.bzh/assets/92621d69-716d-46d3-be66-b40bec4e7c95.mp3",
-    "duree": null,
-    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-mañ.\nUr bank ruz evit skoazell ar maouezi gwallgaset get ar baotred a zo bet staliet e Plouneour-Menez e penn kentañ ar miz, él e 23 gumun ‘zo àr dachenn Montroulez-Kumuniezh.\nLakaet eo bet chouk d’ar skolaj ha da vurev klañvdiourezed, ur plas lec’h ‘zo pasapl a dud é tremen.\nMona Jaouen ha Tangi Daniel a zo kuzulierion.ezed kêr e Plouneour-Menez. Muioc’h a ditoutoù gete doc’h mikro Erwan Blanchard.\nAn dibenn-sizhun tremenet e oa bet aozet ur festival e Roazhon get ar gevredigezh Watoo-siita evit devezh etrevroadel gwirioù ar vugale.\nWatoo-siita a zo ur gevredigezh a voda tud ag Afrika a zo deuet da chom da Frañs. Aozet en deus neuze ur festival, Racines e anv, hag a oa e bal lakaat ar vugale da ouiet hiroc’h àr o bro orin hag ar vro m’emaint é chom evit m’em santehent gwriziet en div vro. Tud Watoo-Siita o deus kinniget un abadenn disadorn e Roazhon neuze asambl get al laz-kanañ e brezhoneg Kan dre gan. Selaouomp Jean-René Ar Moulleg kaner e Kan dre Gan get Anton Burel.\nDa glevet ivez en doereioù:\n-Devezh etrevroadel ar stourm doc’h ar feulsterioù graet d’ar ar mouezi get ar baotred eo hiriv.\n-Ar poliser en deus lazhet Nahel Merzouk a vo barnet en asizoù evit muntr.\n-Ar gelaouenn 60 millions de consommateurs a vo marse prenet get Xavier Niel an embreger pec’henn àr Free.\n-Harzet eo get ar justis al labourioù da sevel ur greizenn bac’hañ e Naoned evit an estranjourion a zo dibaper. (CRA)\n-4 c'humun er Morbihan ha peder arall e Penn-ar-bed a zo anavet él é c’houzanv gwallreuz naturel a gaoz d’ar sec’hor.\n-Ne vo ket gwerzhet lodennoù kleub foot Gwengamp da Cyril Hanouna.\n-Chom a ray serret ti-gwilioudiñ Landerne betek an 3 a viz Genver."
    }
   ]
  },
@@ -80,7 +80,7 @@
   "episodes": [
    {
     "id": "2a0ca96e-1ea1-4175-ba11-0c8103561d8d",
-    "titre": "E brezhoneg - A Lesneven, l'une des plus anciennes écoles Diwan risque de fermer ses portes",
+    "titre": "E brezhoneg - A Lesneven, l'une des plus anciennes écoles Diwan en grande difficulté financière",
     "date": "2026-12-03T05:35:30+00:00",
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c4beb9f2-e4ce-469a-91bd-24bd4297216d/27164-03.12.2026-ITEMA_24776975-2026B51954S0337-NET_29A_52986FA7-E701-4540-9CA2-D144A0725138-21-672ea80908ac322208ab476430967050.mp3",
     "duree": 129,
