@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T01:00:33.013365+00:00",
+ "maj": "2026-12-05T10:48:56.689693+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "85790a6b-bcec-4af3-99ca-e4c14784f683",
+    "titre": "E brezhoneg - \"J'ai déjà offert le même à plein de gens\", les livres restent une valeur sûre des cadeaux de Noël",
+    "date": "2026-12-05T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/2d4e6e38-92b1-4b1d-a600-6bd535ff5624/27164-05.12.2026-ITEMA_24780775-2026B51954S0339-NET_29A_E3B0CB10-79D1-444A-BDD0-A8AB29B91412-21-78e0b31ab0794061f00250a48058b391.mp3",
+    "duree": 113,
+    "texte": "durée : 00:01:53  - Bez 'vo ur bern tud er stalioù d'ar Sadorn 5 ha d'ar Sul 6 a viz Kerzu, teir sizhun a-raok Nedeleg. Poent bras eo skrivañ ul lizher da tad kozh Nedeleg ma 'fell deoc'h. Hag al levrioù a zo e-touez ar profoù 'vez kavet alies dindan ar wezenn sapin. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "d2ab41d9-8d27-442a-bf3e-211e0b742132",
     "titre": "E brezhoneg - Téléthon : Mikael et Yvonne Conq, dont le fils est atteint d'une myopathie, infatigables bénévoles",
     "date": "2026-12-04T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c4beb9f2-e4ce-469a-91bd-24bd4297216d/27164-03.12.2026-ITEMA_24776975-2026B51954S0337-NET_29A_52986FA7-E701-4540-9CA2-D144A0725138-21-672ea80908ac322208ab476430967050.mp3",
     "duree": 129,
     "texte": "durée : 00:02:09  - En arvar emañ skol Diwan Lesneven. Un toull zo e-barzh ar c'hef. Ouzphenn 20 000 euro a vank evit echuiñ ar bloavezh. Feurm ar savadur, nebeutoc'h nebeutañ a skolidi, nebeutoc'h a skoazell digant ar Stad ivez... Meur a abeg a zispleg vez tapet berr ar skol, bet krouet 42 vloaz-zo. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "8e4aa762-e89b-4062-a2b8-7a18dc9ffed4",
-    "titre": "E brezhoneg - \"Diaouliged ar menez\", l'école publique de Spézet a désormais un nom et il est en breton",
-    "date": "2026-12-02T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/56c328db-ff5b-4bf5-9ad8-af23c4cbdc10/27164-02.12.2026-ITEMA_24775500-2026B51954S0336-NET_29A_A9C83415-D9CA-45A2-938C-56470DD73351-21-0e238e62792788a258dcd8f6fb4be173.mp3",
-    "duree": 122,
-    "texte": "durée : 00:02:02  - Dibabet ez eus bet un anv da skol buplik Speied ha n'he doa anv ebet dibaoe 1982, pa 'oa bet digoret. Ar rektorelezh en deus bet goulennet digant an ti-kêr dibab unan. An dilennidi zo o paouez votiñ, d'al Lun 30 a viz Du diouzh noz. Hag unan e brezhoneg an hini eo : \"skol diaouliged ar menez\". \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
