@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T03:17:13.469112+00:00",
+ "maj": "2026-12-06T13:36:20.918433+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "3615c789-d40d-4dcf-b167-1b7fd15ed16b",
+    "titre": "E brezhoneg - Trombinoscope saisi au lycée Diwan de Carhaix : plus de 200 personnes rassemblées devant la gendarmerie",
+    "date": "2026-12-06T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/fefa3c06-05b2-4e68-8755-8973cd27ec75/27164-06.12.2026-ITEMA_24781626-2026B51954S0340-NET_29A_D48311B6-B73E-47BD-96CD-CB7BBC894EC9-21-1b863309f9a6c1f5afa96d0e3b33c76b.mp3",
+    "duree": 128,
+    "texte": "durée : 00:02:08  - Tro 200 den o doa manifestet e Karaez d'ar Sadorn 5 a viz Kerzu evit goulenn groñs ma vefe restoalet poltredaoueg lise Diwan Karaez bet sezizet gant ar jañdarmed penn kentañ mi Du. Ankeniet eo al liseidi hag o zud 'vefe implijet ar poltredoù-se evit lakaat gwask war luskad  sokial ar re yaouank. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "85790a6b-bcec-4af3-99ca-e4c14784f683",
     "titre": "E brezhoneg - \"J'ai déjà offert le même à plein de gens\", les livres restent une valeur sûre des cadeaux de Noël",
     "date": "2026-12-05T06:32:00+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/efdf7710-5cbb-4f86-b98a-68c7ba511a98/27164-04.12.2026-ITEMA_24778691-2026B51954S0338-NET_29A_B5420203-3AE0-472F-99AA-9AD6FE73AD0E-21-f9e2a64f651d53a64252527a125da752.mp3",
     "duree": 214,
     "texte": "durée : 00:03:34  - Ur bern abadennoù a vo kaset e Frañs a-bezh, evit dastum moneiz a-benn sikour an dud klañv hag arc'hantaouiñ an enklask diwar-benn ar c'hleñvedoù genetek ral. War-dro 30 eurvezh a vo skignet war-eeun war chadennoù France Télévision. Ha kalz darvoudoù zo aozet er vro, evel e Gwitalmeze, e bro Leon. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "2a0ca96e-1ea1-4175-ba11-0c8103561d8d",
-    "titre": "E brezhoneg - A Lesneven, l'une des plus anciennes écoles Diwan en grande difficulté financière",
-    "date": "2026-12-03T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c4beb9f2-e4ce-469a-91bd-24bd4297216d/27164-03.12.2026-ITEMA_24776975-2026B51954S0337-NET_29A_52986FA7-E701-4540-9CA2-D144A0725138-21-672ea80908ac322208ab476430967050.mp3",
-    "duree": 129,
-    "texte": "durée : 00:02:09  - En arvar emañ skol Diwan Lesneven. Un toull zo e-barzh ar c'hef. Ouzphenn 20 000 euro a vank evit echuiñ ar bloavezh. Feurm ar savadur, nebeutoc'h nebeutañ a skolidi, nebeutoc'h a skoazell digant ar Stad ivez... Meur a abeg a zispleg vez tapet berr ar skol, bet krouet 42 vloaz-zo. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
