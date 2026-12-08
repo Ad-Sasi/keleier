@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T05:05:40.705829+00:00",
+ "maj": "2026-12-08T18:37:55.578634+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85332",
+    "titre": "Keleier ar vro d'ar Meurzh 8 a viz Kerzu 2026",
+    "date": "2026-12-08T09:03:45+00:00",
+    "audio": "https://api.radios.bzh/assets/5e7624c5-534f-4a02-99ef-84567665c20f.mp3",
+    "duree": null,
+    "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nDilennadegoù er stad Spagn\nTrec'h eo bet ar Partido Popular, strollad an tu dehoù, en dilennagoù e bro Spagn. Ha prest eo ar c'hentañ ministr nevez da labourat gant Vox, strollad an tu dehoù pellañ, evit sevel ur gouarnamant. Ur pezh cheñchamant a vefe evit ar vro abaoe fin rennad Franco e 1975. Penaos e wel an arzourezed hag arzourien ar cheñchamant-se er Stad Spagnol ? Setu ar pezh he doa goulennet skipailh Radio Breizh digant izili ar strollad katalan Les Testadures hag reoù ar strollad Euskarad Ezezez en Transmusicales.\nUr pennad-kaoz gant Metig Jakez Vargas\n« Kasit ar poltridi en dro deomp » ! \n250 lisead, kelenner, mignoned Diwan ha kerent liseidi Diwan ‘noant dibunet war straedoù Karaez disadorn. Bet int beket ti an archerien evit goulenn ganto ma vo rentet trombinoskop al liseidi zo bet serret ganto e miz Du. Dre heg ‘oa roet ar poltridi sur deoc’h gant renerezh al lise... Met diwar goulenn groñs prokulor ar Republik ivez. O kas un enklask emañ ar jandarmed evit goût piv ‘neus klasket stankañ an RN 164 e penn kentañ miz Du, un danvez obererezh ‘neus bet efed ebet. Neuzen, ‘pezh zo bet lakaet war wel ‘ba Karaez disadorn eo, ivez, ar bec’h ‘zo taolet war ar yaouankiz er mare mañ da geñver al lusadoù sokial. \nUr pennad-kaoz gant Erwan Blanchard\nHa da glevet ivez er c'heleier :\nWar hent ar brezel diabarzh e Liban ?\nNac'het eo bet gant ar Justis e tistrofe ar skolveuriad Andreas Malm\nTrec'h al liseidi hag ar studierien o stourm ?"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85294",
     "titre": "Keleier ar vro d'al Lun 07 a viz Kerdu 2026",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/2483853c-7223-482e-8182-987c4d91da42.mp3",
     "duree": null,
     "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nEuzkarreg, yezh ofisiel 'ba Ipparalde: 7500 manifestour 'ba Baiona \nNevez zo e oa bet ur vanifestadeg vras e Baiona evit ma vefe an Euskareg yezh kenofisiel en Iparralde pe Bro Euskal an Hanternoz. Galvet e oa bet ar vanifestadeg gant Euskal Konfederazioa pe Kengevredad Euskal a vod kevredigezhioù a labour war dreuzkas an euskareg, e mesk ar c’hevredigezhioù a zo ezel deus ar c’hengevredad-mañ ez eus Seaska, ar skolioù en euskareg dre soubidigezh hag AEK a zesk euskareg d’an oadourien. Dalc’het e oa bet en ur c’henarroud diaez evit an euskareg : kenderc’hel a ra an niver a euskaregerien da zigreskiñ hag eo stanket an traoù ba ofis publik an euskareg. Setu d’ar sadorn 21 a viz e oa bet dalc’het ar vanifestadeg ha neus graet berzh, 7500 den o deus manifestet evit an euskareg ken ofisiel ha gellout bevañ en Euskareg en Iparralde, selaouomp diouzhtu Sebastien Castet mouezh aotreet an Euskal Konfederazioa ... Ur pennad-kaoz gant Anton Burel. Advouezhiet eo gant Benjamin Bouard.\n[Stal.bzh] (http://Stal.bzh) 'neus diorrenet un arload!\nAr bajenn-se a oa dija moiand ober geti àr an urzhiataer, ha bremañ eo daet maez stumm un arload, pe un appli. Aesoc’h eo neuze da implij àr ar pellgomzerioù hezoug ha pa vehe get Android pe get Apple. Krouet e oa bet [Stal.bzh] (http://Stal.bzh) get Mignoned ar brezhoneg e 2019 evit lakaat àr wel ar brezhoneg e bed an ekonomiezh. Jenovefa Rosmorduc gopradez ar gevredigezh a ginniga an arload. Emañ gant Korentin Bagot e RBG.\nHa da selaou ouzhpenn 'bar c'heleier:\nPemp bloaz toull-bac'h gant Nicolas Sarkozy!\nEmili Koenig, an djihadistez eus Breizh, 'chomo 16 vloaz 'bar prizon\nUn devezh luskad sokial 'vo hudu 'ba Breizh ha 'ba Frañs\nSoutenet eo implijidi ti gwilioudiñ Landerne\nAr polis a gendalc'h da serriñ tud 'noant kemeret perzh 'bar vanifestadeg d'ar 17 a viz Du\nMilizag SP-Pariz SG ha Lannuon FC-Le Mans FC da geñver Kip Bro-C'hall d'an 19 pe d'an 20 a viz Kerdu"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85111",
-    "titre": "Keleier ar vro d'al Lun 30 a viz Kalan-Gouiañv 2026",
-    "date": "2026-11-30T08:21:51+00:00",
-    "audio": "https://api.radios.bzh/assets/3031c26a-90e9-4814-a5d2-734a8723079a.mp3",
-    "duree": null,
-    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-man.\nTregontvet Saloñs Levrioù Pluguen e oa an dibenn sizhun-mañ. Ur saloñs levrioù liesyezhek eo, troet àr al lennegezh evit ar yaouankiz.\nKalz a vrezhonegerion a za da glask levrioù evit ho bugale eno. Hag ouzhpenn standoù levrioù a oa kinniget : sonadegoù, un abadenn margodennoù, atalieroù arzoù-kaer pe c'hoazh lennadennoù evit ar vugale a oa kinniget ivez...\nAnnaig Rouxel a gemera perzh e aozadur ar saloñs. Eviti eo a-bouez diskouez d'ar vugale e c'heller bout maget get meur a sevenadur.\nUr reportaj get Metig Jakez-Vargas. \nTan pe « Kok » er yezh tsotzil maya, setu al levr a zo bet laket àr wel eno.\nUr levr dibar, skrivet e brezhoneg get Maelenn Bernard ha he c’hamaladez maya Martina Diaz Perez, he deus bevet ur prantad kriz ag istor ar Zapatisted en Chiapas, ur rannvro a Mec'hiko.\nMuioc'h a zisplegadennoù àr ar raktres get Maelenn Bernard hag an dresourez Anna Duval-Gwennog, doc'h mikro Metig Jakez-Vargas.\nDa glevet ivez en doereioù:\n-Distroet eo an tu dehoù e penn bro Spagn.\n-Harz-labour hollek ha manifestadegoù a vo àrc’hoazh evit kresk ar goproù.\n-Reuz a zo bet e Biarritz disadorn da geñver friko ar C’hanon français.\n-Poblañs Kemperle n'eus votet \"Ya\" er referendom àr ar c’hameraioù evezhiañ.\n-Un tolpadeg a oa e Mur disadorn a-enep d’an tourioù-avel."
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "bdc20ca3-306a-4680-8c85-ee6e02b19902",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-12-08T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/80553c83-1852-4e34-a383-e6ece1907de5/27164-08.12.2026-ITEMA_24784335-2026B51954S0342-NET_29A_23F897BA-A65C-4F50-A860-5AD513B303CF-21-051c95d5aab6f78ae0f90d4e4bca61db.mp3",
+    "duree": 106,
+    "texte": "durée : 00:01:46 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "a0dd30e6-65e2-4c71-b877-3310f920110c",
     "titre": "E brezhoneg - \"Sans les dons à la SNSM on ne pourrait plus intervenir en mer\"",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/fefa3c06-05b2-4e68-8755-8973cd27ec75/27164-06.12.2026-ITEMA_24781626-2026B51954S0340-NET_29A_D48311B6-B73E-47BD-96CD-CB7BBC894EC9-21-1b863309f9a6c1f5afa96d0e3b33c76b.mp3",
     "duree": 128,
     "texte": "durée : 00:02:08  - Tro 200 den o doa manifestet e Karaez d'ar Sadorn 5 a viz Kerzu evit goulenn groñs ma vefe restoalet poltredaoueg lise Diwan Karaez bet sezizet gant ar jañdarmed penn kentañ mi Du. Ankeniet eo al liseidi hag o zud 'vefe implijet ar poltredoù-se evit lakaat gwask war luskad  sokial ar re yaouank. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "85790a6b-bcec-4af3-99ca-e4c14784f683",
-    "titre": "E brezhoneg - \"J'ai déjà offert le même à plein de gens\", les livres restent une valeur sûre des cadeaux de Noël",
-    "date": "2026-12-05T06:32:00+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/2d4e6e38-92b1-4b1d-a600-6bd535ff5624/27164-05.12.2026-ITEMA_24780775-2026B51954S0339-NET_29A_E3B0CB10-79D1-444A-BDD0-A8AB29B91412-21-78e0b31ab0794061f00250a48058b391.mp3",
-    "duree": 113,
-    "texte": "durée : 00:01:53  - Bez 'vo ur bern tud er stalioù d'ar Sadorn 5 ha d'ar Sul 6 a viz Kerzu, teir sizhun a-raok Nedeleg. Poent bras eo skrivañ ul lizher da tad kozh Nedeleg ma 'fell deoc'h. Hag al levrioù a zo e-touez ar profoù 'vez kavet alies dindan ar wezenn sapin. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
