@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T04:50:03.576440+00:00",
+ "maj": "2026-12-09T21:11:10.888248+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85376",
+    "titre": "Keleier ar vro d'ar Merc'her 09 a viz-Kerzu 2026",
+    "date": "2026-12-09T08:07:02+00:00",
+    "audio": "https://api.radios.bzh/assets/379dd713-cac0-4ad6-91a0-1ed59950af5a.mp3",
+    "duree": null,
+    "texte": "Gant Benjamin Bouard eo bet embannet ar c'heleier.\nUl listennad goulennoù diwar-bouez ar violañsoù seksel e skolioù ar vro.\nAr wech kentañ eo 'vez kinniget an dra-se er vro, deus ar skol betek al lise. Deuet eo ar soñj-mañ a-ziwar al lezenn a-enep d'ar violañsoù seksel ha seksist, a vo votet gant ar Sened a-barzh pell. Met an dra-se ne blij d'ar c'hevredigezhioù o deus kinniget al lezenn-mañ. Selaouomp Harry Renner, mestr-skol ha ken-sekretour an FSU-SNUIPP.\nUn atersadenn gant Aodren Trehin.\nLoran, gitarour Les Ramoneurs de Menhirs, bet serret gant ar polis.\nTamallet 'zo dezhañ bezañ outrajet poliserien e Sant-Malo d'an 29 a viz-Here, da-geñver un abadenn vuzik er Route du Rhum. Ur sigaretenn ganab 'nefe diskouezet war al leurenn ivez. Selaouomp kaner ar strollad, Gwenael Kere.\nUn atersadenn gant Yann Boishardy.\nHa da glevet er c'heleier ivez :\nGouarnamant ar Malezi dirak ar justis evit bezañ distrujet re a goadeier.\nDifennet 'zo bet da Google sevel tri data-center er Beljik\nPevarzek reakter EPR 2 nevez a vo savet er Frañs\nDaou vennad-sañsur all a-enep da Sebastien Lecornu\nAr Valières bet saotret gant an uzin simant Lafarge"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85332",
     "titre": "Keleier ar vro d'ar Meurzh 8 a viz Kerzu 2026",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/edd7dc60-0752-41b1-85a7-79d785b531f8.mp3",
     "duree": null,
     "texte": "Gant Benjamin Bouard eo bet embannet ar c'heleier ar mintin-mañ.\nUn enklask gant Splann diwar-bouez ar violañsoù seksel ha seksist er bagadoù\nUn enklask nevez a zo bet embannet ar mintin-mañ gant Splann, diwar-bouez ar violañsoù seksel ha seksist er bagadoù. Gant Anna Quéré ha Solenne Durox eo bet kaset an enklask-mañ da benn e-pad bloaz. Anna Quéré zo 'vont da lâret deomp perak faote dezhi kontañ deus ar violañsoù-se.\nUn atersadenn gant Aodren Trehin.\nBec'h 'zo degouezhet war-c'horre stasion biologel Rosko.\nStag eo ar stasion-mañ ouzh ar CNRS ha betek-henn eo ar CNRS a rae war-dro e vudjed e-unan. Met dizale 'vo lakaet dindan evezh ministrerezh ar C'hoñchoù Publik sañset. Nec'het eo implijidi stasion Rosko ha bet 'oant bet o vanifestiñ ar sizhun baseet. Selaouomp ar splujer Yann Fontana, hag ar studierien Tangi ar Vourc'h, Matilin Sec'h ha Corentin Kouteller.\nHa da glevet er c'heleier ivez :\nSoudarded ar FIS vo kaset da Gaza.\nNicolas Sarkozy : un afer all a zo bet diskuzhet gant Le Monde ha Mediapart.\nDeuet eo LFI hag an Ekolojisted d'en em renkañ evit an dilennadegoù-prezidant.\nRobert Ménard zo bet kondaonet gant ar justis.\nKeloù deus ar muntr zo bet er Foeil, e-kichenn Sant-Brieg\nUn efed mat 'nefe peulioù an tourioù-avel war al loened-mor, hervez ur studiadenn gant Setec Energie Environnement.\nMarv eo Warren Buffet."
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85150",
-    "titre": "Keleier ar vro d'ar Meurzh 01 a viz Kerdu 2026",
-    "date": "2026-12-01T08:02:18+00:00",
-    "audio": "https://api.radios.bzh/assets/2483853c-7223-482e-8182-987c4d91da42.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nEuzkarreg, yezh ofisiel 'ba Ipparalde: 7500 manifestour 'ba Baiona \nNevez zo e oa bet ur vanifestadeg vras e Baiona evit ma vefe an Euskareg yezh kenofisiel en Iparralde pe Bro Euskal an Hanternoz. Galvet e oa bet ar vanifestadeg gant Euskal Konfederazioa pe Kengevredad Euskal a vod kevredigezhioù a labour war dreuzkas an euskareg, e mesk ar c’hevredigezhioù a zo ezel deus ar c’hengevredad-mañ ez eus Seaska, ar skolioù en euskareg dre soubidigezh hag AEK a zesk euskareg d’an oadourien. Dalc’het e oa bet en ur c’henarroud diaez evit an euskareg : kenderc’hel a ra an niver a euskaregerien da zigreskiñ hag eo stanket an traoù ba ofis publik an euskareg. Setu d’ar sadorn 21 a viz e oa bet dalc’het ar vanifestadeg ha neus graet berzh, 7500 den o deus manifestet evit an euskareg ken ofisiel ha gellout bevañ en Euskareg en Iparralde, selaouomp diouzhtu Sebastien Castet mouezh aotreet an Euskal Konfederazioa ... Ur pennad-kaoz gant Anton Burel. Advouezhiet eo gant Benjamin Bouard.\n[Stal.bzh] (http://Stal.bzh) 'neus diorrenet un arload!\nAr bajenn-se a oa dija moiand ober geti àr an urzhiataer, ha bremañ eo daet maez stumm un arload, pe un appli. Aesoc’h eo neuze da implij àr ar pellgomzerioù hezoug ha pa vehe get Android pe get Apple. Krouet e oa bet [Stal.bzh] (http://Stal.bzh) get Mignoned ar brezhoneg e 2019 evit lakaat àr wel ar brezhoneg e bed an ekonomiezh. Jenovefa Rosmorduc gopradez ar gevredigezh a ginniga an arload. Emañ gant Korentin Bagot e RBG.\nHa da selaou ouzhpenn 'bar c'heleier:\nPemp bloaz toull-bac'h gant Nicolas Sarkozy!\nEmili Koenig, an djihadistez eus Breizh, 'chomo 16 vloaz 'bar prizon\nUn devezh luskad sokial 'vo hudu 'ba Breizh ha 'ba Frañs\nSoutenet eo implijidi ti gwilioudiñ Landerne\nAr polis a gendalc'h da serriñ tud 'noant kemeret perzh 'bar vanifestadeg d'ar 17 a viz Du\nMilizag SP-Pariz SG ha Lannuon FC-Le Mans FC da geñver Kip Bro-C'hall d'an 19 pe d'an 20 a viz Kerdu"
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "d00bcd47-f7be-4c98-84b2-a9091668f662",
+    "titre": "E brezhoneg - \"Avec l'IA, les cyberattaques sont plus accessibles, plus grandes et plus faciles à mener\"",
+    "date": "2026-12-09T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/dc4f5204-eccf-4ac0-85db-0a8ce18785aa/27164-09.12.2026-ITEMA_24785873-2026B51954S0343-NET_29A_BEB62EFE-230C-4CB0-8381-1B76FC2BC4A2-21-07046156e4a680f58b8d3ebee575c995.mp3",
+    "duree": 129,
+    "texte": "durée : 00:02:09  - Muioc'h mui a siber-tagadennoù a zo. Tost bemdez vez kaste deomp posteloù a-berzh embregezhioù, kevredigezhioù pe strollegezhioù evit lar eo bet tapet hor roadennoù personel gant morlaeron informatek.  Diorren an IA a zo kaoz. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "bdc20ca3-306a-4680-8c85-ee6e02b19902",
     "titre": "Keleier : Ar reportaj",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/cfcc5efb-05b7-4c7e-b5fb-13b1c65e8737/27164-07.12.2026-ITEMA_24782777-2026B51954S0341-NET_29A_04447BB5-5724-45AA-8C2D-5EC2CA63384B-21-886b8f20ef7b5106fe0bd2e3064756cc.mp3",
     "duree": 118,
     "texte": "durée : 00:01:58  - Evel bep bloaz e vezomp broudet da reiñ arc'hant d'ar c'hevredigezhioù a-raok fin miz Kerzu evit paeañ nebeutoc'h a dailhoù. Ur prantad mil a-bouez eo evit an SNSM da skouer. 80% deus ar pezh zo ezhomm gant ar saveterien war vor a zepand eus ar sammadoù arc'hant vez roet dezho. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "3615c789-d40d-4dcf-b167-1b7fd15ed16b",
-    "titre": "E brezhoneg - Trombinoscope saisi au lycée Diwan de Carhaix : plus de 200 personnes rassemblées devant la gendarmerie",
-    "date": "2026-12-06T06:32:00+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/fefa3c06-05b2-4e68-8755-8973cd27ec75/27164-06.12.2026-ITEMA_24781626-2026B51954S0340-NET_29A_D48311B6-B73E-47BD-96CD-CB7BBC894EC9-21-1b863309f9a6c1f5afa96d0e3b33c76b.mp3",
-    "duree": 128,
-    "texte": "durée : 00:02:08  - Tro 200 den o doa manifestet e Karaez d'ar Sadorn 5 a viz Kerzu evit goulenn groñs ma vefe restoalet poltredaoueg lise Diwan Karaez bet sezizet gant ar jañdarmed penn kentañ mi Du. Ankeniet eo al liseidi hag o zud 'vefe implijet ar poltredoù-se evit lakaat gwask war luskad  sokial ar re yaouank. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
