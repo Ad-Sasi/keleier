@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T21:11:10.888248+00:00",
+ "maj": "2026-12-10T10:27:15.721218+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85414",
+    "titre": "Keleier ar vro d'ar Yaou 10 a viz Kerzu",
+    "date": "2026-12-10T08:57:15+00:00",
+    "audio": "https://api.radios.bzh/assets/5d716cc2-ed54-4e6b-8b88-84ed2b879641.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\n« Morlaix Diversités » : ur strollad a-enep ar revelouriezh e bro Montroulez\nUr strollad evit difenn soñj an dud a zo aet skuizh gant ar mod ma vez skeudennet ar plac'hed war skritelloù pe c'hoazh al livadurioù el lec'hioù foran eo. Burutellañ a ra e izili ul lodenn eus an oberennoù zo bet livet war mogerioù tiez bro Montroulez. Warno livadurioù maouezed « kaer » hervez ar standardoù braventez ha sekselaet, bet savet da geñver ur festival street art. Nevez zo ‘oa bet bannet pentur war al livadur a zo war kastell-dour Sant-Marzhin hag evit poent ne oarer ket gant piv. Met savet zo un tabut. Muioc’h gant Anjelina ha Kevin ‘gomz e anv « Morlaix diversités ».\nBilañs kentañ brastres departamant Il-ha-Gwilen evit ar brezhoneg hag ar gallaoueg\nE-mesk an traoù pleustrek a zo bet graet gant an departamant en tri bloaz diwezhañ emañ arc’hantaouiñ ar skoaziad Desk, staliañ panelloù teiryezhek mont-tre e kumun Mousterel ar Gwast ha war ar Regalante, an hent marc'h-houarn etre Menez Mikael ar Mor ha Bro Naoned. Selaouomp Denez Marchand bezprezidant an departamant e karg deus ar sevenadur ha yezhoù Breizh.\nHa da glevet ivez er c'heleier : \n- Ar wech kentañ e vo d'ul land bezañ renet gant an tu dehoù pellañ e Alamagn abaoe fin an eil brezel bed\n- Marvet eo Ginette Kolinka\n- Kreskiñ a raio an taosioù war an tiez goullo adalek ar 1añ a viz Genver\n- Goulenn a ra an aozadur etre-sindikadoù e c'hellfe pep hini kaout un den gwirion ouzh ar pellgomz ha ket an IA\n- Dougen klemm a ra 95 tad ha mamm eus skol Victor Hugo e Douarnenez a-enep d'an ti-kêr"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85376",
     "titre": "Keleier ar vro d'ar Merc'her 09 a viz-Kerzu 2026",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/669aa676-3667-408c-b86c-ea2c0f999d22.mp3",
     "duree": null,
     "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\nEn arvar emañ skol Diwan Lesneven\n20 000 euro a ra diouer d’ar skol evit gellout klokaat ur budjed a 120 000 euro ar bloaz. Ha prestik n’hallo ket ar skol paeañ an holl gargoù zo war he chouk : feurm ar savadurioù, goproù an implijiadezed ha kement zo. ‘Ba Diwan Lesneven eo 70 bugel zo skoliataet eus ar skol-vamm betek ar skol gentañ derez. Muioc’h a displegadennoù gant Nadia Broto zo renerez ha skolaerez.\nSinet eo bet ar garta Ya d’ar brezhoneg gant Wok‘n Breizh, ur preti boued Breizh hag Azia e kreiz-kêr Roazhon.\nGanet eo ar preti Wok’n Breizh e Komborn e 2022 hag emañ e Roazhon abaoe 2025. Divizet neus Jeremy Chapron a zo e penn ar preti sinañ ar garta Ya d’ar Brezhoneg evit lakaat war wel hor yezh en e breti. Selaouomp diouzhtu Elora Rivières a zo kargadez a ziorren e Ofis Publik ar Brezhoneg\nHa da glevet ivez er c'heleier : \n- 24 den a zo marvet dec'h e Ukren\n- Daou derez ouzhpenn d'an temperadurioù rak-industriel a zo bet e miz Du\n- Barnet e oa prezidant kozh kambr breizhat micherioù an artizaned dimeurzh evit harellerezh seksel\n- Daveennoù personel 10 000 tiegezh eus Kemper a zo bet laeret da heul ur siber-tagadenn\n- Reuz a zo ur wech ouzhpenn tro-dro d'ar festival Hellfest er prud'hommes\n- Diskoachet en deus an Erer Kozh ul lodenn vat deus e frogramadur"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85192",
-    "titre": "Keleier ar vro d'ar Merc'her 02 a viz-Kerzu 2026",
-    "date": "2026-12-02T08:07:53+00:00",
-    "audio": "https://api.radios.bzh/assets/edd7dc60-0752-41b1-85a7-79d785b531f8.mp3",
-    "duree": null,
-    "texte": "Gant Benjamin Bouard eo bet embannet ar c'heleier ar mintin-mañ.\nUn enklask gant Splann diwar-bouez ar violañsoù seksel ha seksist er bagadoù\nUn enklask nevez a zo bet embannet ar mintin-mañ gant Splann, diwar-bouez ar violañsoù seksel ha seksist er bagadoù. Gant Anna Quéré ha Solenne Durox eo bet kaset an enklask-mañ da benn e-pad bloaz. Anna Quéré zo 'vont da lâret deomp perak faote dezhi kontañ deus ar violañsoù-se.\nUn atersadenn gant Aodren Trehin.\nBec'h 'zo degouezhet war-c'horre stasion biologel Rosko.\nStag eo ar stasion-mañ ouzh ar CNRS ha betek-henn eo ar CNRS a rae war-dro e vudjed e-unan. Met dizale 'vo lakaet dindan evezh ministrerezh ar C'hoñchoù Publik sañset. Nec'het eo implijidi stasion Rosko ha bet 'oant bet o vanifestiñ ar sizhun baseet. Selaouomp ar splujer Yann Fontana, hag ar studierien Tangi ar Vourc'h, Matilin Sec'h ha Corentin Kouteller.\nHa da glevet er c'heleier ivez :\nSoudarded ar FIS vo kaset da Gaza.\nNicolas Sarkozy : un afer all a zo bet diskuzhet gant Le Monde ha Mediapart.\nDeuet eo LFI hag an Ekolojisted d'en em renkañ evit an dilennadegoù-prezidant.\nRobert Ménard zo bet kondaonet gant ar justis.\nKeloù deus ar muntr zo bet er Foeil, e-kichenn Sant-Brieg\nUn efed mat 'nefe peulioù an tourioù-avel war al loened-mor, hervez ur studiadenn gant Setec Energie Environnement.\nMarv eo Warren Buffet."
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "03985a7b-1ad1-4a30-9dd4-f56fec06b01f",
+    "titre": "E brezhoneg - Questionnaire sur les violences sexistes et sexuelles : \"les enseignants ne sont pas formés\"",
+    "date": "2026-12-10T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c853da6c-a3e7-47a1-a066-4700b7aac961/27164-10.12.2026-ITEMA_24787408-2026B51954S0344-NET_29A_48C3CDB3-9607-48C1-A53D-5070652D3CAF-21-dcd7b0201eabdf11b7ceba441ac698d4.mp3",
+    "duree": 119,
+    "texte": "durée : 00:01:59  - Penaos gouzout ez eus bugale gwazh eus feulsterioù seksel e skol-mañ-skol ? Kinniget vo d'an holl re yaouank ur goulennaoueg, eus fin ar skol-vamm betek al lise. Met n'eo ket prest ar skolioù pa vank psikologourien er skolioù ha stummadurioù evit ar skolaerrien, hervez ar sindikad FSU-Snuipp. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "d00bcd47-f7be-4c98-84b2-a9091668f662",
     "titre": "E brezhoneg - \"Avec l'IA, les cyberattaques sont plus accessibles, plus grandes et plus faciles à mener\"",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/80553c83-1852-4e34-a383-e6ece1907de5/27164-08.12.2026-ITEMA_24784335-2026B51954S0342-NET_29A_23F897BA-A65C-4F50-A860-5AD513B303CF-21-051c95d5aab6f78ae0f90d4e4bca61db.mp3",
     "duree": 106,
     "texte": "durée : 00:01:46 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "a0dd30e6-65e2-4c71-b877-3310f920110c",
-    "titre": "E brezhoneg - \"Sans les dons à la SNSM on ne pourrait plus intervenir en mer\"",
-    "date": "2026-12-07T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/cfcc5efb-05b7-4c7e-b5fb-13b1c65e8737/27164-07.12.2026-ITEMA_24782777-2026B51954S0341-NET_29A_04447BB5-5724-45AA-8C2D-5EC2CA63384B-21-886b8f20ef7b5106fe0bd2e3064756cc.mp3",
-    "duree": 118,
-    "texte": "durée : 00:01:58  - Evel bep bloaz e vezomp broudet da reiñ arc'hant d'ar c'hevredigezhioù a-raok fin miz Kerzu evit paeañ nebeutoc'h a dailhoù. Ur prantad mil a-bouez eo evit an SNSM da skouer. 80% deus ar pezh zo ezhomm gant ar saveterien war vor a zepand eus ar sammadoù arc'hant vez roet dezho. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
