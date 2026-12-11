@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T10:27:15.721218+00:00",
+ "maj": "2026-12-11T05:55:37.464698+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "175ace24-7806-449f-b197-761cd3585c28",
+    "titre": "E brezhoneg : Depuis Lannion, il voit les glaces la banquise fondre de manière \"spontus\"",
+    "date": "2026-12-11T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/1edb8f5b-7a46-40f2-9aaa-029b5636c696/27164-11.12.2026-ITEMA_24789001-2026B51954S0345-NET_29A_C7DB88AD-4204-401D-9C7B-3AE76029F495-21-e15f8983da9af73fef051cc986cf28ac.mp3",
+    "duree": 115,
+    "texte": "durée : 00:01:55  - Biskoazh ken moan ar skorn e mor-skorn Artikel er goañv-mañ, hervez un danevell bet embannet gant ajañs amerikan ar meurvorioù hag an aergelc'h dimerc'her. Ha kement-se abalamour da dommadur an hin a ouzphenn an ajañs-se. An dra-se eo bet merzhet ivez gant tud Météo France hag a labour e Lannuon. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "03985a7b-1ad1-4a30-9dd4-f56fec06b01f",
     "titre": "E brezhoneg - Questionnaire sur les violences sexistes et sexuelles : \"les enseignants ne sont pas formés\"",
     "date": "2026-12-10T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/dc4f5204-eccf-4ac0-85db-0a8ce18785aa/27164-09.12.2026-ITEMA_24785873-2026B51954S0343-NET_29A_BEB62EFE-230C-4CB0-8381-1B76FC2BC4A2-21-07046156e4a680f58b8d3ebee575c995.mp3",
     "duree": 129,
     "texte": "durée : 00:02:09  - Muioc'h mui a siber-tagadennoù a zo. Tost bemdez vez kaste deomp posteloù a-berzh embregezhioù, kevredigezhioù pe strollegezhioù evit lar eo bet tapet hor roadennoù personel gant morlaeron informatek.  Diorren an IA a zo kaoz. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "bdc20ca3-306a-4680-8c85-ee6e02b19902",
-    "titre": "Keleier : Ar reportaj",
-    "date": "2026-12-08T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/80553c83-1852-4e34-a383-e6ece1907de5/27164-08.12.2026-ITEMA_24784335-2026B51954S0342-NET_29A_23F897BA-A65C-4F50-A860-5AD513B303CF-21-051c95d5aab6f78ae0f90d4e4bca61db.mp3",
-    "duree": 106,
-    "texte": "durée : 00:01:46 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
