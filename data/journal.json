@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T05:55:37.464698+00:00",
+ "maj": "2026-12-11T23:39:08.595041+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -26,8 +26,16 @@
   "nom": "Keleier ar Vro",
   "episodes": [
    {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85446",
+    "titre": "Keleier ar vro d'ar Gwener 11 a viz An Azvent 2026",
+    "date": "2026-12-11T08:21:39+00:00",
+    "audio": "https://api.radios.bzh/assets/39be3ae3-85f5-4a5f-a844-baf0c33a0ca3.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-mañ.\nAr sizhun baset e oa bet embannet un enklask get ar gelaouenn Splann diàr-benn ar feulsterioù seksel er bagadoù.\nKaoz a oa enni a feulsterioù a zo bet e Bagad Gwened. Tro he doa bet Enora Molac da c'houlenn o soñj àr an enklask-se get daou soner, Alex hag Ider e pad an Trañsmusicales. Penaos e oa bet degemeret an enklask gete ? Respont doc'h mikro Enora Molac a radio BOA.\nBerzh en doa graet ur seurt sonadeg ar bagad en Transmusicales disadorn daoust da enklask Splann. Tapet en doa ar pennsoner, Etienne Chouzier ar gaoz àr al leurenn evit burutellat ar feulsterioù seksel hag an tu dehoù pellañ.\nFlorent Manaudou é ober gouren ! Biskoazh kement all !\nDaet ‘oa da Vreizh e-korf an nevez hañv an hani ‘zo bet kampion olimpek neuial da glask gouiet hiroc’h àr ar sport-se ag hon bro ni. Petra ‘zo kaoz ? Kinniget ‘zo bet ur raktres sevel ur film get ti produiñ « Le troisième oeil » da vBodadeg ar Gouren get Florent ha Laure Manaudou el tudennoù pennañ. « Joue la comme Manaudou » setu titl an abadenn.\nDiouzhtu ‘neus asantet Pauline Sellin, zo ken-brezidantez Bodadeg ar gouren anezhi, labourat àr ar raktres da lakaat he sport muiañ karet àr wel. Muioc’h geti.\nDa glevet ivez:\n-Gadi Eisenkot a zo e penn Israel e plas Benyamin Netanyahou.\n-Strollad ar re C’hlas a vota adal hiriv betek disul evit choej ma yint asambl get LFI evit en dilennadegoù ar blez é tonet.\n-Mediapart a damalla Jean-Luc Mélenchon da vout embannet skridoù enep-yuzev pe complotist àr Facebook.\n-95 klemm a zo bet savet doc’h ti-kêr Douarnenez get familhoù ar vugale skoliataet er skol Victor Hugo.\n-Un enklask publik a zo da geñver asten an uzin produiñ armoù e Pont ar veuzenn.\n-Nac’het eo bet ar rekour savet get ur c’holektif a-enep da vrasaat teuzour lastez Pondi."
+   },
+   {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85414",
-    "titre": "Keleier ar vro d'ar Yaou 10 a viz Kerzu",
+    "titre": "Keleier ar vro d'ar Yaou 10 a viz Kerzu 2026",
     "date": "2026-12-10T08:57:15+00:00",
     "audio": "https://api.radios.bzh/assets/5d716cc2-ed54-4e6b-8b88-84ed2b879641.mp3",
     "duree": null,
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/b4514106-6fcd-4ec3-a26c-e409fd86a5ee.mp3",
     "duree": null,
     "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nAfer poltredaoueg Lise Diwan Karaez : Ur vanif a vo warc'hoazh e Karaez\nWarc’hoazh ‘vo manifestet gant kerent liseidi Diwan ! Fell ‘ra dezho ma vo roet en dro pe distrujet an trombinoskop zo bet serret gant ar jandarmed. Evit magañ un enklask emaint gantañ da geñver ar manifestadegoù sokial oa bet goulennet poltridi ar re yaouank e miz Du. Re zo re eme Federasion Diwan, se zo kaoz ‘vo bodet an holl a vanka dezho souten Lise Diwan ‘ba karaez adalek 11e. Kar ankeniet eo lod eus ar gerent gant seurt doareoù polis. Selaouomp Job an Nen zo e vab ‘ba lise Diwan.\nUr pennad-kaoz gant Erwan Blanchard\nUn navet planedenn a zo e sistem an heol ?\nEizh planedenn, goût a rit mat, a zo e-barzh sistem an heol. Ploudon (Pluton) ne vez ket sellet e-giz ur blanedenn ken, abaoe ma oa tennet kuit er bloavezh 2005. Met lod skiantourien a soñj dezho memestra e c'hallfe bezañ ur blanedenn all ha n'eo ket kavet c'hoazh, pelloc'h evit Ploudon. « Planedenn Nav » eo bet anvet. An esperañs a zo gant darn deus ar skiantourien da zont a-benn da welet anezhi dizale, gras d'an teleknogiezhioù nevez ha d'an teleskop Vera Rubin e Bro-Chili dreist-holl. Goulennet hon eus e soñj gant Dominique Merrien, deus ar gevredigezh Loargann.\nUr pennad-koaz gant Benjamin Bouard\nHa da glevet ivez er c'heleier :\nMoustrerezh a enep dizalc'hourien Papoua ar c'hornôg.\nAr strollad \"Unité Communiste\" a zo en arvar da vezañ disolvet\nAr skolveuriad Svedenat Andreas Malm a zo bet toullbac'het gant ar Polis gall\nLoran, kaner ar strollad punk Les Ramoneurs de Menhirs zo bet lakaet war evezh ar polis\nKrogadoù melldroad an dibenn-sizhun er c'hampionad"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85232",
-    "titre": "Keleier ar vro d'ar Yaou 3 a viz Kerzu 2026",
-    "date": "2026-12-03T08:39:22+00:00",
-    "audio": "https://api.radios.bzh/assets/669aa676-3667-408c-b86c-ea2c0f999d22.mp3",
-    "duree": null,
-    "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\nEn arvar emañ skol Diwan Lesneven\n20 000 euro a ra diouer d’ar skol evit gellout klokaat ur budjed a 120 000 euro ar bloaz. Ha prestik n’hallo ket ar skol paeañ an holl gargoù zo war he chouk : feurm ar savadurioù, goproù an implijiadezed ha kement zo. ‘Ba Diwan Lesneven eo 70 bugel zo skoliataet eus ar skol-vamm betek ar skol gentañ derez. Muioc’h a displegadennoù gant Nadia Broto zo renerez ha skolaerez.\nSinet eo bet ar garta Ya d’ar brezhoneg gant Wok‘n Breizh, ur preti boued Breizh hag Azia e kreiz-kêr Roazhon.\nGanet eo ar preti Wok’n Breizh e Komborn e 2022 hag emañ e Roazhon abaoe 2025. Divizet neus Jeremy Chapron a zo e penn ar preti sinañ ar garta Ya d’ar Brezhoneg evit lakaat war wel hor yezh en e breti. Selaouomp diouzhtu Elora Rivières a zo kargadez a ziorren e Ofis Publik ar Brezhoneg\nHa da glevet ivez er c'heleier : \n- 24 den a zo marvet dec'h e Ukren\n- Daou derez ouzhpenn d'an temperadurioù rak-industriel a zo bet e miz Du\n- Barnet e oa prezidant kozh kambr breizhat micherioù an artizaned dimeurzh evit harellerezh seksel\n- Daveennoù personel 10 000 tiegezh eus Kemper a zo bet laeret da heul ur siber-tagadenn\n- Reuz a zo ur wech ouzhpenn tro-dro d'ar festival Hellfest er prud'hommes\n- Diskoachet en deus an Erer Kozh ul lodenn vat deus e frogramadur"
    }
   ]
  },
