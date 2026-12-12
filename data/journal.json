@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T23:39:08.595041+00:00",
+ "maj": "2026-12-12T14:52:15.437854+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "81f22d82-e01c-4ed0-9b46-427c65a71c9f",
+    "titre": "E brezhoneg - \"Nous demandons une autonomie\", le Conseil Régional de Bretagne doit économiser 53 millions d'euros",
+    "date": "2026-12-12T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/4fdd869a-8659-49a5-9b61-69795db67fd7/27164-12.12.2026-ITEMA_24790149-2026B51954S0346-NET_29A_2BB0A587-883C-471B-BA36-5EA112C4FDBC-21-f7cae82977e0569d5a658b7785aad142.mp3",
+    "duree": 111,
+    "texte": "durée : 00:01:51  - Ret e vo da Rannvro Breizh espern 53 milion a euroioù ar bloaz a zeu. Tabutet o deus bet an holl dilennidi diwar budjed 2027 e Roazhon d'an 10 ha d'an 11 a viz Kerzu. Ezhomm ez eus d'ober war-dro an digresk bras se. E-tro 50 milion euro zo bet tennet gant ar Stad digant ar Rannvro e daou vloaz dija. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "175ace24-7806-449f-b197-761cd3585c28",
     "titre": "E brezhoneg : Depuis Lannion, il voit les glaces la banquise fondre de manière \"spontus\"",
     "date": "2026-12-11T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c853da6c-a3e7-47a1-a066-4700b7aac961/27164-10.12.2026-ITEMA_24787408-2026B51954S0344-NET_29A_48C3CDB3-9607-48C1-A53D-5070652D3CAF-21-dcd7b0201eabdf11b7ceba441ac698d4.mp3",
     "duree": 119,
     "texte": "durée : 00:01:59  - Penaos gouzout ez eus bugale gwazh eus feulsterioù seksel e skol-mañ-skol ? Kinniget vo d'an holl re yaouank ur goulennaoueg, eus fin ar skol-vamm betek al lise. Met n'eo ket prest ar skolioù pa vank psikologourien er skolioù ha stummadurioù evit ar skolaerrien, hervez ar sindikad FSU-Snuipp. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "d00bcd47-f7be-4c98-84b2-a9091668f662",
-    "titre": "E brezhoneg - \"Avec l'IA, les cyberattaques sont plus accessibles, plus grandes et plus faciles à mener\"",
-    "date": "2026-12-09T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/dc4f5204-eccf-4ac0-85db-0a8ce18785aa/27164-09.12.2026-ITEMA_24785873-2026B51954S0343-NET_29A_BEB62EFE-230C-4CB0-8381-1B76FC2BC4A2-21-07046156e4a680f58b8d3ebee575c995.mp3",
-    "duree": 129,
-    "texte": "durée : 00:02:09  - Muioc'h mui a siber-tagadennoù a zo. Tost bemdez vez kaste deomp posteloù a-berzh embregezhioù, kevredigezhioù pe strollegezhioù evit lar eo bet tapet hor roadennoù personel gant morlaeron informatek.  Diorren an IA a zo kaoz. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
