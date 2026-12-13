@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T06:28:06.403207+00:00",
+ "maj": "2026-12-13T23:50:59.596929+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "8b1cb18b-5e77-4ba7-bf9e-bea0f6845424",
+    "titre": "E brezhoneg - \"Pas parce que c'est en breton qu'on peut dire n'importe quoi\", une veillée veut dépoussiérer les textes",
+    "date": "2026-12-13T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a8b44da2-2177-44fc-9b36-7a0d4231e079/27164-13.12.2026-ITEMA_24790979-2026B51954S0347-NET_29A_C29FC9D1-B89A-4DA0-8FE0-030F63ADD294-21-e6aaed4500776c5a650185cdd245c0ba.mp3",
+    "duree": 121,
+    "texte": "durée : 00:02:01  - Bez 'vo dalc'het ur veilhadeg e Plounevez-Moedeg d'ar Sul 13 a viz Kerzu goude-kreisteiz. Hag an aozerien, tud skol Diwan ar barrez, a c'houlenn digant ar re a gemero perzh dont hep kontañ pe kanañ istorioù lous, e-giz ma c'heller klevout er beilhadegoù a-wechoù. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "81f22d82-e01c-4ed0-9b46-427c65a71c9f",
     "titre": "E brezhoneg - \"Nous demandons une autonomie\", le Conseil Régional de Bretagne doit économiser 53 millions d'euros",
     "date": "2026-12-12T06:32:00+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/1edb8f5b-7a46-40f2-9aaa-029b5636c696/27164-11.12.2026-ITEMA_24789001-2026B51954S0345-NET_29A_C7DB88AD-4204-401D-9C7B-3AE76029F495-21-e15f8983da9af73fef051cc986cf28ac.mp3",
     "duree": 115,
     "texte": "durée : 00:01:55  - Biskoazh ken moan ar skorn e mor-skorn Artikel er goañv-mañ, hervez un danevell bet embannet gant ajañs amerikan ar meurvorioù hag an aergelc'h dimerc'her. Ha kement-se abalamour da dommadur an hin a ouzphenn an ajañs-se. An dra-se eo bet merzhet ivez gant tud Météo France hag a labour e Lannuon. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "03985a7b-1ad1-4a30-9dd4-f56fec06b01f",
-    "titre": "E brezhoneg - Questionnaire sur les violences sexistes et sexuelles : \"les enseignants ne sont pas formés\"",
-    "date": "2026-12-10T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/c853da6c-a3e7-47a1-a066-4700b7aac961/27164-10.12.2026-ITEMA_24787408-2026B51954S0344-NET_29A_48C3CDB3-9607-48C1-A53D-5070652D3CAF-21-dcd7b0201eabdf11b7ceba441ac698d4.mp3",
-    "duree": 119,
-    "texte": "durée : 00:01:59  - Penaos gouzout ez eus bugale gwazh eus feulsterioù seksel e skol-mañ-skol ? Kinniget vo d'an holl re yaouank ur goulennaoueg, eus fin ar skol-vamm betek al lise. Met n'eo ket prest ar skolioù pa vank psikologourien er skolioù ha stummadurioù evit ar skolaerrien, hervez ar sindikad FSU-Snuipp. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
