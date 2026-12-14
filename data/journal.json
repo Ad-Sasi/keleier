@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T23:50:59.596929+00:00",
+ "maj": "2026-12-14T14:18:50.463834+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85499",
+    "titre": "Keleier ar vro d'al Lun 14 a viz Here",
+    "date": "2026-12-14T08:25:19+00:00",
+    "audio": "https://api.radios.bzh/assets/e381aa81-5c28-41b1-96a7-c059b5ed13c0.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas \nPeseurt budjed rannvroel evit 2027 ?\nDav e vo d’ar c’huzul rannvro espern 53 milion a euroioù ouzhpenn, rak nebeutoc’h c’hoazh a arc’hant a vo roet gant ar Stad d'ar rannvroioù hervez ar raktres-lezenn arc’hant a zo bet kinniget gant ar gouarnamant. Ar muiañ niver sokialour er rannvro a fell dezhi ampellat postadurioù arc'hant zo, serriñ plasoù er stummadurioù, ha digreskiñ ar budjedoù dre vras, estreget reoù ar sevenadur, ar sport hag ar bolitikerezh yezh. Selaouomp ali div guzulierez rannvro : Ana Sohier ha Stéphanie Stoll.\nPlas ar brezhoneg er mediaoù\nTi ar Vro Pondi hag an Espace Kenere o doa pedet pemp kazetenner ha kazetennerez da zont evit kontañ deus plas ar brezhoneg er mediaoù en deiz-hiziv. Pe vefe er c'hazetennoù, er radio, en tele pe c'hoazh dre Internet emañ an traoù o cheñch evit ar brezhoneg. Deus un tu zo nebeutoc'h a vrezhonegerien evit tregont vloaz 'zo, met deus an tu all eo kresket ar mediaoù brezhonek er vro. Benjamin Bouard 'neus goulennet o ali gant daou zen bet pedet disadorn : selaouomp Ninnog Louis digentañ, katennerez e Frañs 3 Breizh, ha Christian Gouerou, bet kazetenner en Ouest-France. \nHa da glevet ivez er c'heleier : \n- Cheñch prezeg a ra Israel diwar-benn ar balestinianed\n- Un uzin danvez tarzh a zo tarzhet disadorn e Serbia\n- Kendec'hel a ra ar c'houlzad kabaliñ evit an dilennadegoù prezidant e Frañs\n- Sportoù"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85446",
     "titre": "Keleier ar vro d'ar Gwener 11 a viz An Azvent 2026",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/b52a5210-1b85-4fb7-a107-5dd1797c20b6.mp3",
     "duree": null,
     "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\n1000 manifestour ouzh friko ar \"C'hanon Français\" 'ba Gwened\nGoude Biarritz ar sizhun paset, pred ar C’hanon français a oa e Gwened disadorn. Un tregontad a gevredgezhioù, sindikadoù, strolladoù politikel ha strolloù enepfaskour a Frañs a-bezh o doa galvet da vanifestiñ da 10 eur 30. Setu perak e oa gortozet get ar prefeti etre 2000 ha 3000 den met benn ar fin e oa kentoc’h tro-dro 1000 manifestour a oa daet. N’int ket daet da benn da blantiñ reuz barzh ar friko kement a boliserion a oa bet kaset e tal sal ar C’horus, e lec’h ma oa ar pred. Pasapl a c’haz lakrimojen a zo bet tennet àr enebourion ar C’hanon français ha dour zo bet lakaet àrne ivez get ar c’hanolioù met chomet eo sioul a-walc’h memestra an traoù dre vras. Aotreet e oa ar pred hag ar vanifestadeg evit doujiñ àr an dro da gwir da vanifestiñ ha d’ar gwir em dolpiñ. Aodren Trehin a oa aet àr blas.\nSevel doareoù skol reizh hag e yezhoù bro!\nUn devezh preder diàr ar skol a oa aozet disadorn get ar gevredigezh Bretagne majeure, Brest Mestr e brezhoneg e palez ar c’hongresoù e Pondi. D’ar mintin e oa un daol gren àr kelenn ar brezhoneg hag ar gallaoueg er skol get Jean-Claude Ar Ruyet, Mazeas Ar Brun, Mélanie Jouitteau, Michel Feltin-Palas ha Christian Troadec. Ha d’enderv e oa bet lakaet ar gaoz àr ar skol dre vras : Penaos adsevel ur skol reizh hag efedus ? Kouviet e oa bet Anne Frémaux, Jean-Louis Le Mée, Mélanie Thomin, Paul Molac ha Nil Caouissin da sevel o c’hinnigoù. Jean-Claude Ar Ruyet sekretour ar gevredigezh a oa doc’h mikro Aodren Trehin.\nHa de selaou ouzhpenn 'bar c'heleier:\nBolloré 'bal lez-varn 'pad dek devezh\nGadi Eisenkot 'vefe gouest da sevel ur gouarnamant 'ba Izrael\n500 manifester 'vit derc'hel an ti gwilioudiñ 'ba Landerne\nRave-Party 'ba Bruz: 400 den zo bet kastizet!\nPaotred RC Gwened 'neunt gounezet o match kentañ e Top 14 ar bloaz mañ\nKampionad Breizh cyclo-cross: Enora Aveline (OC Locmine) ha Louis Tangi (ACT Cycling) 'neunt gounezet Kampionad Breizh"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85253",
-    "titre": "Keleier ar vro d'ar Gwener 4 a viz Kerzu 2026",
-    "date": "2026-12-04T09:13:08+00:00",
-    "audio": "https://api.radios.bzh/assets/b4514106-6fcd-4ec3-a26c-e409fd86a5ee.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nAfer poltredaoueg Lise Diwan Karaez : Ur vanif a vo warc'hoazh e Karaez\nWarc’hoazh ‘vo manifestet gant kerent liseidi Diwan ! Fell ‘ra dezho ma vo roet en dro pe distrujet an trombinoskop zo bet serret gant ar jandarmed. Evit magañ un enklask emaint gantañ da geñver ar manifestadegoù sokial oa bet goulennet poltridi ar re yaouank e miz Du. Re zo re eme Federasion Diwan, se zo kaoz ‘vo bodet an holl a vanka dezho souten Lise Diwan ‘ba karaez adalek 11e. Kar ankeniet eo lod eus ar gerent gant seurt doareoù polis. Selaouomp Job an Nen zo e vab ‘ba lise Diwan.\nUr pennad-kaoz gant Erwan Blanchard\nUn navet planedenn a zo e sistem an heol ?\nEizh planedenn, goût a rit mat, a zo e-barzh sistem an heol. Ploudon (Pluton) ne vez ket sellet e-giz ur blanedenn ken, abaoe ma oa tennet kuit er bloavezh 2005. Met lod skiantourien a soñj dezho memestra e c'hallfe bezañ ur blanedenn all ha n'eo ket kavet c'hoazh, pelloc'h evit Ploudon. « Planedenn Nav » eo bet anvet. An esperañs a zo gant darn deus ar skiantourien da zont a-benn da welet anezhi dizale, gras d'an teleknogiezhioù nevez ha d'an teleskop Vera Rubin e Bro-Chili dreist-holl. Goulennet hon eus e soñj gant Dominique Merrien, deus ar gevredigezh Loargann.\nUr pennad-koaz gant Benjamin Bouard\nHa da glevet ivez er c'heleier :\nMoustrerezh a enep dizalc'hourien Papoua ar c'hornôg.\nAr strollad \"Unité Communiste\" a zo en arvar da vezañ disolvet\nAr skolveuriad Svedenat Andreas Malm a zo bet toullbac'het gant ar Polis gall\nLoran, kaner ar strollad punk Les Ramoneurs de Menhirs zo bet lakaet war evezh ar polis\nKrogadoù melldroad an dibenn-sizhun er c'hampionad"
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "9cbea445-4a8a-4617-af43-227db5457651",
+    "titre": "E brezhoneg - \"De l'ombre pour 60 vaches !\", un poirier exceptionnel du Trégor nominé pour l'arbre de l'année",
+    "date": "2026-12-14T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/f6ea1365-2c1b-4d01-8999-bbf19b70d80f/27164-14.12.2026-ITEMA_24792178-2026B51954S0348-NET_29A_0784D1A0-B767-4891-86EA-24C9176883C2-21-88f7f62bc02290c8e77b53804c22d0ce.mp3",
+    "duree": 108,
+    "texte": "durée : 00:01:48  - Ur pezh mell gwezenn-ber eus bro Dreger zo war ar renk evit kenstrivadeg gwezenn ar bloaz. Er C'hozh-Varc'hat emañ, e-barzh unan eus parkeier, Alain ha Valérie Le Bris, e penn un ti-feurm saout laezh. War-dro 15 metrad uhelder eo ar wezenn-se hag ur spesad ispisial an hini eo. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "8b1cb18b-5e77-4ba7-bf9e-bea0f6845424",
     "titre": "E brezhoneg - \"Pas parce que c'est en breton qu'on peut dire n'importe quoi\", une veillée veut dépoussiérer les textes",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/4fdd869a-8659-49a5-9b61-69795db67fd7/27164-12.12.2026-ITEMA_24790149-2026B51954S0346-NET_29A_2BB0A587-883C-471B-BA36-5EA112C4FDBC-21-f7cae82977e0569d5a658b7785aad142.mp3",
     "duree": 111,
     "texte": "durée : 00:01:51  - Ret e vo da Rannvro Breizh espern 53 milion a euroioù ar bloaz a zeu. Tabutet o deus bet an holl dilennidi diwar budjed 2027 e Roazhon d'an 10 ha d'an 11 a viz Kerzu. Ezhomm ez eus d'ober war-dro an digresk bras se. E-tro 50 milion euro zo bet tennet gant ar Stad digant ar Rannvro e daou vloaz dija. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "175ace24-7806-449f-b197-761cd3585c28",
-    "titre": "E brezhoneg : Depuis Lannion, il voit les glaces la banquise fondre de manière \"spontus\"",
-    "date": "2026-12-11T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/1edb8f5b-7a46-40f2-9aaa-029b5636c696/27164-11.12.2026-ITEMA_24789001-2026B51954S0345-NET_29A_C7DB88AD-4204-401D-9C7B-3AE76029F495-21-e15f8983da9af73fef051cc986cf28ac.mp3",
-    "duree": 115,
-    "texte": "durée : 00:01:55  - Biskoazh ken moan ar skorn e mor-skorn Artikel er goañv-mañ, hervez un danevell bet embannet gant ajañs amerikan ar meurvorioù hag an aergelc'h dimerc'her. Ha kement-se abalamour da dommadur an hin a ouzphenn an ajañs-se. An dra-se eo bet merzhet ivez gant tud Météo France hag a labour e Lannuon. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
