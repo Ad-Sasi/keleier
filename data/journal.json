@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T14:18:50.463834+00:00",
+ "maj": "2026-12-15T12:44:37.638307+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85553",
+    "titre": "Keleier ar vro d'ar Meurzh 15 a viz Kerzu 2026",
+    "date": "2026-12-15T08:58:09+00:00",
+    "audio": "https://api.radios.bzh/assets/db5c74a3-eb7e-46d0-a184-d479d6e19d36.mp3",
+    "duree": null,
+    "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nUr film diwar-benn Skol Larruen\nSkol Larruen, e-kichen Rostrenenn, a zo hanterkant a vugale enni. Bugale deus Larruen evel-just ha lod all c'hoazh deus ar parrezioù tro-war-dro. Er c'hornig-bro-se n'eus nemet e Larruen, koulz lâret, e vez kinniget klasoù divyezhek, galleg ha brezhoneg, d'an dud. Ha plijadur a vo er skol hiziv avat : ur film a vo troe, gant ar videast amatour Olivier Caillebot, evit kontañ istor ar skol ha kompren peseurt cheñchamañchoù zo bet abaoe hanterkant vloaz 'zo, pe ouzhpenn. Evit an dra-se 'zo bet pedet ur bern tud da zont da gaozeal dirak e gamera. Selaouomp Jilao Coffornic, mestr-skol e skol Larruen.\nUr pennad-kaoz gant Benjamin Bouard\nUr bennoberenn deus lennegezh ar bed a zo bremañ e brezhoneg !\nAï mare an azvent ha setu ar mare evit an dud da glask profoù Nedeleg da c’houlenn, ha perak pas levrioù e Brezhoneg ? Aï omp ba mare pouezusañ evit an embannerien, etre Saloñs Karaez ha Nedeleg e vez gwerzhet un tamm mat deus al levrioù brezhoneg gwerzhet bep bloaz. Evit sikour ac’hanoc’h ha gouzout peseurt levr zo bet embannet ar bloaz-mañ e oa bet embannet Katalog Nedeleg 2026 gant Kuzul ar Brezhoneg a c’hell an nen kavout war e lec’hienn, [brezhoneg.org] (http://brezhoneg.org) . E-mesk al levrioù embannet da vare mare al levrioù neunt graet trouz ‘heus Un den kozh a lenne romantoù Karantez gant Luis Sepulveda. Ur bennoberenn deus lennegezh ar bed skrivet gant ur skrivagner a vro Chile lakaet e brezhoneg gant Fulup Kloareg. Deuet e oa da gomz deus e levr gant izili bodad lenn lenn a-stroll e Roazhon sizhun zo, selaouomp anezhañ diouzhtu o tisplegañ deomp petra neus desachet anezhañ ha roet ar c’hoant dezhañ treiñ al levr-mañ e brezhoneg\nUr pennad-kaoz gant Anton Burel\nHa da glevet ivez er c'heleier :\nEmvod uhel ar G20 e Florida (SUA)\nKeloù deus ar gwalldaol faskour e Milwaukee (SUA)\nPeseurt chenchamant evit pobl Balestina gant gouarnamant nevez Gadi Eisenkot ?\nCheñchamantoù a zo e penn Stad Roazhon"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85499",
     "titre": "Keleier ar vro d'al Lun 14 a viz Here",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/5e7624c5-534f-4a02-99ef-84567665c20f.mp3",
     "duree": null,
     "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nDilennadegoù er stad Spagn\nTrec'h eo bet ar Partido Popular, strollad an tu dehoù, en dilennagoù e bro Spagn. Ha prest eo ar c'hentañ ministr nevez da labourat gant Vox, strollad an tu dehoù pellañ, evit sevel ur gouarnamant. Ur pezh cheñchamant a vefe evit ar vro abaoe fin rennad Franco e 1975. Penaos e wel an arzourezed hag arzourien ar cheñchamant-se er Stad Spagnol ? Setu ar pezh he doa goulennet skipailh Radio Breizh digant izili ar strollad katalan Les Testadures hag reoù ar strollad Euskarad Ezezez en Transmusicales.\nUr pennad-kaoz gant Metig Jakez Vargas\n« Kasit ar poltridi en dro deomp » ! \n250 lisead, kelenner, mignoned Diwan ha kerent liseidi Diwan ‘noant dibunet war straedoù Karaez disadorn. Bet int beket ti an archerien evit goulenn ganto ma vo rentet trombinoskop al liseidi zo bet serret ganto e miz Du. Dre heg ‘oa roet ar poltridi sur deoc’h gant renerezh al lise... Met diwar goulenn groñs prokulor ar Republik ivez. O kas un enklask emañ ar jandarmed evit goût piv ‘neus klasket stankañ an RN 164 e penn kentañ miz Du, un danvez obererezh ‘neus bet efed ebet. Neuzen, ‘pezh zo bet lakaet war wel ‘ba Karaez disadorn eo, ivez, ar bec’h ‘zo taolet war ar yaouankiz er mare mañ da geñver al lusadoù sokial. \nUr pennad-kaoz gant Erwan Blanchard\nHa da glevet ivez er c'heleier :\nWar hent ar brezel diabarzh e Liban ?\nNac'het eo bet gant ar Justis e tistrofe ar skolveuriad Andreas Malm\nTrec'h al liseidi hag ar studierien o stourm ?"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85294",
-    "titre": "Keleier ar vro d'al Lun 07 a viz Kerdu 2026",
-    "date": "2026-12-07T08:03:02+00:00",
-    "audio": "https://api.radios.bzh/assets/b52a5210-1b85-4fb7-a107-5dd1797c20b6.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\n1000 manifestour ouzh friko ar \"C'hanon Français\" 'ba Gwened\nGoude Biarritz ar sizhun paset, pred ar C’hanon français a oa e Gwened disadorn. Un tregontad a gevredgezhioù, sindikadoù, strolladoù politikel ha strolloù enepfaskour a Frañs a-bezh o doa galvet da vanifestiñ da 10 eur 30. Setu perak e oa gortozet get ar prefeti etre 2000 ha 3000 den met benn ar fin e oa kentoc’h tro-dro 1000 manifestour a oa daet. N’int ket daet da benn da blantiñ reuz barzh ar friko kement a boliserion a oa bet kaset e tal sal ar C’horus, e lec’h ma oa ar pred. Pasapl a c’haz lakrimojen a zo bet tennet àr enebourion ar C’hanon français ha dour zo bet lakaet àrne ivez get ar c’hanolioù met chomet eo sioul a-walc’h memestra an traoù dre vras. Aotreet e oa ar pred hag ar vanifestadeg evit doujiñ àr an dro da gwir da vanifestiñ ha d’ar gwir em dolpiñ. Aodren Trehin a oa aet àr blas.\nSevel doareoù skol reizh hag e yezhoù bro!\nUn devezh preder diàr ar skol a oa aozet disadorn get ar gevredigezh Bretagne majeure, Brest Mestr e brezhoneg e palez ar c’hongresoù e Pondi. D’ar mintin e oa un daol gren àr kelenn ar brezhoneg hag ar gallaoueg er skol get Jean-Claude Ar Ruyet, Mazeas Ar Brun, Mélanie Jouitteau, Michel Feltin-Palas ha Christian Troadec. Ha d’enderv e oa bet lakaet ar gaoz àr ar skol dre vras : Penaos adsevel ur skol reizh hag efedus ? Kouviet e oa bet Anne Frémaux, Jean-Louis Le Mée, Mélanie Thomin, Paul Molac ha Nil Caouissin da sevel o c’hinnigoù. Jean-Claude Ar Ruyet sekretour ar gevredigezh a oa doc’h mikro Aodren Trehin.\nHa de selaou ouzhpenn 'bar c'heleier:\nBolloré 'bal lez-varn 'pad dek devezh\nGadi Eisenkot 'vefe gouest da sevel ur gouarnamant 'ba Izrael\n500 manifester 'vit derc'hel an ti gwilioudiñ 'ba Landerne\nRave-Party 'ba Bruz: 400 den zo bet kastizet!\nPaotred RC Gwened 'neunt gounezet o match kentañ e Top 14 ar bloaz mañ\nKampionad Breizh cyclo-cross: Enora Aveline (OC Locmine) ha Louis Tangi (ACT Cycling) 'neunt gounezet Kampionad Breizh"
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "1dc19dd0-3db5-4afd-b863-1341ce1af6ff",
+    "titre": "E brezhoneg -  \"Tout le monde veut venir !\", les illuminations de Noël à Locronan attirent des milliers de personnes",
+    "date": "2026-12-15T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/8b49d355-c526-4d03-ada8-16a9cb949ad2/27164-15.12.2026-ITEMA_24792638-2026B51954S0349-NET_29A_2D4D1A34-CF4D-453C-B5BD-1C03A6332E13-21-89fb9a6c2eda262400f68e9257eed432.mp3",
+    "duree": 125,
+    "texte": "durée : 00:02:05  - Bez ez eus ur mor a dud hag a ya da Lokorn en deizioù-mañ. Roet ez eus bet lañs da gouleier ha marc'had Nedeleg d'ar Sadorn 12 a viz Kerzu.\nDegadoù a viliadoù a dud 'ya di e-korf teir sizhun d'ar c'houlz-se bep bloaz, dibaoe 12 vloaz. Tud ar vro a gemer perzh a-benn degemer mat ar weladennerien. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "9cbea445-4a8a-4617-af43-227db5457651",
     "titre": "E brezhoneg - \"De l'ombre pour 60 vaches !\", un poirier exceptionnel du Trégor nominé pour l'arbre de l'année",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a8b44da2-2177-44fc-9b36-7a0d4231e079/27164-13.12.2026-ITEMA_24790979-2026B51954S0347-NET_29A_C29FC9D1-B89A-4DA0-8FE0-030F63ADD294-21-e6aaed4500776c5a650185cdd245c0ba.mp3",
     "duree": 121,
     "texte": "durée : 00:02:01  - Bez 'vo dalc'het ur veilhadeg e Plounevez-Moedeg d'ar Sul 13 a viz Kerzu goude-kreisteiz. Hag an aozerien, tud skol Diwan ar barrez, a c'houlenn digant ar re a gemero perzh dont hep kontañ pe kanañ istorioù lous, e-giz ma c'heller klevout er beilhadegoù a-wechoù. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "81f22d82-e01c-4ed0-9b46-427c65a71c9f",
-    "titre": "E brezhoneg - \"Nous demandons une autonomie\", le Conseil Régional de Bretagne doit économiser 53 millions d'euros",
-    "date": "2026-12-12T06:32:00+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/4fdd869a-8659-49a5-9b61-69795db67fd7/27164-12.12.2026-ITEMA_24790149-2026B51954S0346-NET_29A_2BB0A587-883C-471B-BA36-5EA112C4FDBC-21-f7cae82977e0569d5a658b7785aad142.mp3",
-    "duree": 111,
-    "texte": "durée : 00:01:51  - Ret e vo da Rannvro Breizh espern 53 milion a euroioù ar bloaz a zeu. Tabutet o deus bet an holl dilennidi diwar budjed 2027 e Roazhon d'an 10 ha d'an 11 a viz Kerzu. Ezhomm ez eus d'ober war-dro an digresk bras se. E-tro 50 milion euro zo bet tennet gant ar Stad digant ar Rannvro e daou vloaz dija. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
