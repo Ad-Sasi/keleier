@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T01:26:06.887134+00:00",
+ "maj": "2026-12-17T08:31:10.779669+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "d13d0ad6-c6e5-4cf4-a945-871c9478c6e5",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-12-17T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/4393973a-1a22-425c-bb30-6e44e7c82fa8/27164-17.12.2026-ITEMA_24796926-2026B51954S0351-NET_29A_46CD85C7-7D1D-4B19-8F62-93E581F445B5-21-df74d1755ab847b44e74e0b4e7279d18.mp3",
+    "duree": 123,
+    "texte": "durée : 00:02:03 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "ad8bca34-7272-494a-9a61-048cd90b202b",
     "titre": "E brezhoneg - Les collégiens de Plougastel à la découverte du chantier de rénovation d'un bateau historique",
     "date": "2026-12-16T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/8b49d355-c526-4d03-ada8-16a9cb949ad2/27164-15.12.2026-ITEMA_24792638-2026B51954S0349-NET_29A_2D4D1A34-CF4D-453C-B5BD-1C03A6332E13-21-89fb9a6c2eda262400f68e9257eed432.mp3",
     "duree": 125,
     "texte": "durée : 00:02:05  - Bez ez eus ur mor a dud hag a ya da Lokorn en deizioù-mañ. Roet ez eus bet lañs da gouleier ha marc'had Nedeleg d'ar Sadorn 12 a viz Kerzu.\nDegadoù a viliadoù a dud 'ya di e-korf teir sizhun d'ar c'houlz-se bep bloaz, dibaoe 12 vloaz. Tud ar vro a gemer perzh a-benn degemer mat ar weladennerien. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "9cbea445-4a8a-4617-af43-227db5457651",
-    "titre": "E brezhoneg - \"De l'ombre pour 60 vaches !\", un poirier exceptionnel du Trégor nominé pour l'arbre de l'année",
-    "date": "2026-12-14T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/f6ea1365-2c1b-4d01-8999-bbf19b70d80f/27164-14.12.2026-ITEMA_24792178-2026B51954S0348-NET_29A_0784D1A0-B767-4891-86EA-24C9176883C2-21-88f7f62bc02290c8e77b53804c22d0ce.mp3",
-    "duree": 108,
-    "texte": "durée : 00:01:48  - Ur pezh mell gwezenn-ber eus bro Dreger zo war ar renk evit kenstrivadeg gwezenn ar bloaz. Er C'hozh-Varc'hat emañ, e-barzh unan eus parkeier, Alain ha Valérie Le Bris, e penn un ti-feurm saout laezh. War-dro 15 metrad uhelder eo ar wezenn-se hag ur spesad ispisial an hini eo. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
