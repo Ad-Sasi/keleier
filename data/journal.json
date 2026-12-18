@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T01:30:04.406830+00:00",
+ "maj": "2026-12-18T08:22:32.009768+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85645",
+    "titre": "Keleier ar vro d'ar Gwener 18 a viz Kerdu 2026",
+    "date": "2026-12-18T07:11:27+00:00",
+    "audio": "https://api.radios.bzh/assets/b65ca52a-4db1-404e-b8b8-1186a8416a3e.mp3",
+    "duree": null,
+    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nTesteniet 'neus war ar Shoah 'pad 30 vloaz: aet eo Ginette Kolinka d'ar bed all \nAet eo Ginette Kolinka d’ar bed all d’an oad a 101 bloaz ar sizhun dremenet. Dec’h ‘oa bet rentet enor dezhi gant Republik Frañs ‘ba Les Invalides ‘ba Pariz. E penn kentañ ar bloavezhioù 2000 ‘noa divizet mont da da gontañ hec’h istor : bac’het ‘oa bet ‘ba kamp Auschwitz pe c’hoazh ‘ba hini ‘oa ‘ba Bergen-Belsen pa oa krennardez. Testeniañ disehan ‘neus graet ‘pad tost 30 kuit na vefe disoñjet ar Shoah, da laret eo gouenlazh ar juzhevien gant an nazied 'pad an eil brezel bed. Meur a wech ‘noa graet tro Frañs evit mont da gomz gant ar skolajidi hag al liseidi. Pemp bloaz zo ‘oa daet da skolaj Saint-Exupery ‘ba Lesneven, diwar goulenn ar gelennerien war an istor, en o mesk Antoine Guerin. Displegadennoù gantañ ouzh mikro Erwan Blanchard.\nMaki Kerloc'h 'ba Sant-Fieg zo lakaet war wel 'ba mirid ar Rezistañs!\nBremañ 'zo tost pemzek vloaz 'zo eo bet savet Mirdi ar Resistañs en Argoad e Zant-Konnan, e Bro-Fañch. Istor ar Resistañs e-barzh ar vro a vez displeget d'an dud eno, ha dreist-holl istor maki Koad Malaouen. Un diskouezhadeg nevez a vez kinniget deomp daou viz 'zo ivez, diwar-bouez istor maki Kerlorc'h, e Sant-Fieg. E miz-Mae 1944 e oa bet krouet ar maki-mañ, gant ouvrierien deus Bro-Gwengamp, ha renet gant ar c'hontremestr Fernand Bonnet. Selaouomp Liloé Hemmert, kernurzierez ar mirdi, asambles gant Benjamin Bouard.\nHa da selaou ouzhpenn 'bar c'heleier:\nManifestadegoù 'vo warc'hoazh: 70 000 poliser 'vo ingalet dre Frañs a-bezh\nStanket 'oa bet lise Kerichen 'ba Brest dec'h\nPevar bloaz a doull-bac'h gant Bolloré!\nKip Bro-C'hall: Milizag-PSG"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85590",
     "titre": "Keleier ar vro d'ar Merc'her 16 a viz An Azvent 2026",
@@ -64,20 +72,20 @@
     "audio": "https://api.radios.bzh/assets/5d716cc2-ed54-4e6b-8b88-84ed2b879641.mp3",
     "duree": null,
     "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas\n« Morlaix Diversités » : ur strollad a-enep ar revelouriezh e bro Montroulez\nUr strollad evit difenn soñj an dud a zo aet skuizh gant ar mod ma vez skeudennet ar plac'hed war skritelloù pe c'hoazh al livadurioù el lec'hioù foran eo. Burutellañ a ra e izili ul lodenn eus an oberennoù zo bet livet war mogerioù tiez bro Montroulez. Warno livadurioù maouezed « kaer » hervez ar standardoù braventez ha sekselaet, bet savet da geñver ur festival street art. Nevez zo ‘oa bet bannet pentur war al livadur a zo war kastell-dour Sant-Marzhin hag evit poent ne oarer ket gant piv. Met savet zo un tabut. Muioc’h gant Anjelina ha Kevin ‘gomz e anv « Morlaix diversités ».\nBilañs kentañ brastres departamant Il-ha-Gwilen evit ar brezhoneg hag ar gallaoueg\nE-mesk an traoù pleustrek a zo bet graet gant an departamant en tri bloaz diwezhañ emañ arc’hantaouiñ ar skoaziad Desk, staliañ panelloù teiryezhek mont-tre e kumun Mousterel ar Gwast ha war ar Regalante, an hent marc'h-houarn etre Menez Mikael ar Mor ha Bro Naoned. Selaouomp Denez Marchand bezprezidant an departamant e karg deus ar sevenadur ha yezhoù Breizh.\nHa da glevet ivez er c'heleier : \n- Ar wech kentañ e vo d'ul land bezañ renet gant an tu dehoù pellañ e Alamagn abaoe fin an eil brezel bed\n- Marvet eo Ginette Kolinka\n- Kreskiñ a raio an taosioù war an tiez goullo adalek ar 1añ a viz Genver\n- Goulenn a ra an aozadur etre-sindikadoù e c'hellfe pep hini kaout un den gwirion ouzh ar pellgomz ha ket an IA\n- Dougen klemm a ra 95 tad ha mamm eus skol Victor Hugo e Douarnenez a-enep d'an ti-kêr"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85376",
-    "titre": "Keleier ar vro d'ar Merc'her 9 a viz-Kerzu 2026",
-    "date": "2026-12-09T08:07:02+00:00",
-    "audio": "https://api.radios.bzh/assets/379dd713-cac0-4ad6-91a0-1ed59950af5a.mp3",
-    "duree": null,
-    "texte": "Gant Benjamin Bouard eo bet embannet ar c'heleier.\nUl listennad goulennoù diwar-bouez ar violañsoù seksel e skolioù ar vro.\nAr wech kentañ eo 'vez kinniget an dra-se er vro, deus ar skol betek al lise. Deuet eo ar soñj-mañ a-ziwar al lezenn a-enep d'ar violañsoù seksel ha seksist, a vo votet gant ar Sened a-barzh pell. Met an dra-se ne blij d'ar c'hevredigezhioù o deus kinniget al lezenn-mañ. Selaouomp Harry Renner, mestr-skol ha ken-sekretour an FSU-SNUIPP.\nUn atersadenn gant Aodren Trehin.\nLoran, gitarour Les Ramoneurs de Menhirs, bet serret gant ar polis.\nTamallet 'zo dezhañ bezañ outrajet poliserien e Sant-Malo d'an 29 a viz-Here, da-geñver un abadenn vuzik er Route du Rhum. Ur sigaretenn ganab 'nefe diskouezet war al leurenn ivez. Selaouomp kaner ar strollad, Gwenael Kere.\nUn atersadenn gant Yann Boishardy.\nHa da glevet er c'heleier ivez :\nGouarnamant ar Malezi dirak ar justis evit bezañ distrujet re a goadeier.\nDifennet 'zo bet da Google sevel tri data-center er Beljik\nPevarzek reakter EPR 2 nevez a vo savet er Frañs\nDaou vennad-sañsur all a-enep da Sebastien Lecornu\nAr Valières bet saotret gant an uzin simant Lafarge"
    }
   ]
  },
  "reportaj": {
   "nom": "Keleier : Ar reportaj",
   "episodes": [
+   {
+    "id": "db960562-2d4e-4891-8485-1dab103ff647",
+    "titre": "E brezhoneg - \"C'est une étape importante\" : Morlaix, premier hôpital de Bretagne à s'engager en faveur du breton",
+    "date": "2026-12-18T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/2f6f325d-cece-48bb-aeb8-498ddd28045f/27164-18.12.2026-ITEMA_24797476-2026B51954S0352-NET_29A_0C6260EC-4CB0-4CBA-AADD-21DB11A15B38-21-33fc987fc54cb00bf4db8350e43b4df3.mp3",
+    "duree": 134,
+    "texte": "durée : 00:02:14  - Plantañ brezhoneg e Ospital Montroulez 'vez graet gant ar gevredigezh Dibistig dibaoe un nebeud bloavezioù. Ha dont a ra brav gant e izili. Ken brav ken ma 'vo sinet karta Ya d'ar brezhoneg gante d'ar Gwener 18 a viz Kerzu. Ar wech kentañ eo d'un ospital sinañ ar garta-mañ. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
    {
     "id": "d13d0ad6-c6e5-4cf4-a945-871c9478c6e5",
     "titre": "Keleier : Ar reportaj",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/6fef3977-4c2c-4d8e-9d2b-511f001c3685/27164-16.12.2026-ITEMA_24794510-2026B51954S0350-NET_29A_E1A4CFDC-4625-44AF-A340-FB2360CA6F0F-21-01e80af1f1a8ba1f29dc31274ec9deb7.mp3",
     "duree": 129,
     "texte": "durée : 00:02:09  - Adnevesaet 'vez L'Anémone war porzh an Tindu e Plougastell. Ur vag kregina eo, bet savet penn kentañ ar bloavezhioù 50. 140 000 euro a goust ar chanter-se, kaset da benn vat gant ar gevredigezh al Lenn Vor. Un digarez eo ivez evit ar re yaouank da c’hoût muioc'h diwar-benn bed ar pesketa gwechall. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "1dc19dd0-3db5-4afd-b863-1341ce1af6ff",
-    "titre": "E brezhoneg -  \"Tout le monde veut venir !\", les illuminations de Noël à Locronan attirent des milliers de personnes",
-    "date": "2026-12-15T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/8b49d355-c526-4d03-ada8-16a9cb949ad2/27164-15.12.2026-ITEMA_24792638-2026B51954S0349-NET_29A_2D4D1A34-CF4D-453C-B5BD-1C03A6332E13-21-89fb9a6c2eda262400f68e9257eed432.mp3",
-    "duree": 125,
-    "texte": "durée : 00:02:05  - Bez ez eus ur mor a dud hag a ya da Lokorn en deizioù-mañ. Roet ez eus bet lañs da gouleier ha marc'had Nedeleg d'ar Sadorn 12 a viz Kerzu.\nDegadoù a viliadoù a dud 'ya di e-korf teir sizhun d'ar c'houlz-se bep bloaz, dibaoe 12 vloaz. Tud ar vro a gemer perzh a-benn degemer mat ar weladennerien. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
