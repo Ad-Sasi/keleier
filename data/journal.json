@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T05:10:15.104423+00:00",
+ "maj": "2026-12-20T12:27:15.008019+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "982b1423-6e2c-4e97-a597-14a162cde8bd",
+    "titre": "E brezhoneg - Heritaj.bzg, une médiathèque en ligne pour découvrir la richesse de la culture bretonne",
+    "date": "2026-12-20T06:32:00+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/f57878e7-4839-436f-9377-bbaa2af93f2e/27164-20.12.2026-ITEMA_24800694-2026B51954S0354-NET_29A_DE22A695-CD7D-4EFC-89AF-94043644BB33-21-285546566577e14e4559796c1e7e7515.mp3",
+    "duree": 132,
+    "texte": "durée : 00:02:12  - Emañ Kenleur o paouez reiñ lañs d'ur vediaoueg enlinenn, heritaj.bzh he anv. Warni e vez kavet dielloù a-bep-seurt hag a lak war-well pinvidigezh sevenadur hengounel Breizh, pe vije dre an dilhad, dre an dañsoù pe dre ar sonerezh. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "db960562-2d4e-4891-8485-1dab103ff647",
     "titre": "E brezhoneg - \"C'est une étape importante\" : Morlaix, premier hôpital de Bretagne à s'engager en faveur du breton",
     "date": "2026-12-18T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/4393973a-1a22-425c-bb30-6e44e7c82fa8/27164-17.12.2026-ITEMA_24796926-2026B51954S0351-NET_29A_46CD85C7-7D1D-4B19-8F62-93E581F445B5-21-df74d1755ab847b44e74e0b4e7279d18.mp3",
     "duree": 123,
     "texte": "durée : 00:02:03  - N'eus bet bugel ebet ganet e ospital Landerne ar miz-mañ ha gwir e vo an dra-se ar mizioù o tont pa vank medisined bugale en ti-gwilioudiñ. \nN'eus ket anv da serriñ da vat ar servij e ospital Landerne lec'h ma vez tro 450 ganedigezh bep bloaz, met nerc'het eo kalz tud eus ar vro memestra. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "ad8bca34-7272-494a-9a61-048cd90b202b",
-    "titre": "E brezhoneg - Les collégiens de Plougastel à la découverte du chantier de rénovation d'un bateau historique",
-    "date": "2026-12-16T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/6fef3977-4c2c-4d8e-9d2b-511f001c3685/27164-16.12.2026-ITEMA_24794510-2026B51954S0350-NET_29A_E1A4CFDC-4625-44AF-A340-FB2360CA6F0F-21-01e80af1f1a8ba1f29dc31274ec9deb7.mp3",
-    "duree": 129,
-    "texte": "durée : 00:02:09  - Adnevesaet 'vez L'Anémone war porzh an Tindu e Plougastell. Ur vag kregina eo, bet savet penn kentañ ar bloavezhioù 50. 140 000 euro a goust ar chanter-se, kaset da benn vat gant ar gevredigezh al Lenn Vor. Un digarez eo ivez evit ar re yaouank da c’hoût muioc'h diwar-benn bed ar pesketa gwechall. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
