@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T06:47:54.023004+00:00",
+ "maj": "2026-12-22T15:55:23.513594+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85723",
+    "titre": "Keleier ar vro d'ar Meurzh 22 a viz An Azvent 2026",
+    "date": "2026-12-22T09:29:57+00:00",
+    "audio": "https://api.radios.bzh/assets/8655bc24-30c0-438e-9091-a4c94426ba5a.mp3",
+    "duree": null,
+    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-mañ.\nGet un tamm avañs ‘oa bet lidet Nandeleg e ti ar vro Kemper dec’h.\nBugale get o zud ha stajidi dañsoù Breizh get Kenleur ‘oa bodet evit un endervezh kan ha dañs. Lusket e oa bet an abadenn get ar strollad Baliskis.\nDavid Ansquer, renour ti ar vro Kemper, Jeanne, Lenaïg ha Katell Kloareg ‘oa bet enrollet get Erwan Blanchard.\nKinnig a reomp deoc’h un tamm sell àr gil àr deizoù-ha-blez a bouez ar blezad 2026.\nDec’h hon eus kinniget deoc’h ur reportaj diàr 20 vlez Brezhoweb a oa bet lidet digwener paset. Hiriv e vo skignet en-dro un atersadenn diàr tri-ugent vlez ar Strollad ar Vro Bagan oa bet lidet ar 24 a viz Genver e Plougerne.\nBrudet eo Strollad ar Vro Bagan evit diskouezh pezhioù c’hoari ‘ba Breizh. Met ouzhpenn ar c’hoariva a ya d’ober Strollad ar Vro Bagan : kentelioù brezhoneg, kanañ ha kement zo ‘c’heller ober. Ha da gomañs ar strollad n’eo ket kroget edan anv Strollad ar Vro Bagan, met ur c’helc’h keltiek krouet e Brignogan. Yvon Abiven, bet maer Sant-Tegoneg ha depute, ‘neus kemeret perzh ‘ba buhez ar c’helc’h-se ‘pa ‘oa yaouank. Hiroc’h geton ha get Goulven Loaeg 'oa bet perzh Oaled ar Vro Bagan. Emaint get Erwan Blanchard.\nDa glevet ivez er c'heleier:\n-Emmanuel Macron a oa el Liban dec’h da souten ar Stad doc'h an Hezbollah ha doc'h Israel.\n-Ar c’hentañ ministr saoz a ya da gas da benn ur reform da ziskar al Lorded.\n-Afer Johanne Young: ur prosez hañval a da gani Mazan.\n-Bugel ar gantreourion edan gwarez ar servijoù sokial a vo marse fiziet d'e dud-kozh.\n-Amine Kessadi mouezh aotreet an ekolojisted a zileza e bost da c’houde aliañs ar re C’hlas get LFI.\n-2 baotr yaouank a zo suspedet a gaouit ur raktres gwalldaol a-enep da meur a sibl, en o mesk LFI.\n-Armoù marvus a vo roet d’ar polis e Sant-Maloù."
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85690",
     "titre": "Keleier ar vro d'al Lun 21 a viz An Azvent 2026",
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/e381aa81-5c28-41b1-96a7-c059b5ed13c0.mp3",
     "duree": null,
     "texte": "Kinniget eo bet ar c'heleier ar mintin-mañ gant Metig Jakez-Vargas \nPeseurt budjed rannvroel evit 2027 ?\nDav e vo d’ar c’huzul rannvro espern 53 milion a euroioù ouzhpenn, rak nebeutoc’h c’hoazh a arc’hant a vo roet gant ar Stad d'ar rannvroioù hervez ar raktres-lezenn arc’hant a zo bet kinniget gant ar gouarnamant. Ar muiañ niver sokialour er rannvro a fell dezhi ampellat postadurioù arc'hant zo, serriñ plasoù er stummadurioù, ha digreskiñ ar budjedoù dre vras, estreget reoù ar sevenadur, ar sport hag ar bolitikerezh yezh. Selaouomp ali div guzulierez rannvro : Ana Sohier ha Stéphanie Stoll.\nPlas ar brezhoneg er mediaoù\nTi ar Vro Pondi hag an Espace Kenere o doa pedet pemp kazetenner ha kazetennerez da zont evit kontañ deus plas ar brezhoneg er mediaoù en deiz-hiziv. Pe vefe er c'hazetennoù, er radio, en tele pe c'hoazh dre Internet emañ an traoù o cheñch evit ar brezhoneg. Deus un tu zo nebeutoc'h a vrezhonegerien evit tregont vloaz 'zo, met deus an tu all eo kresket ar mediaoù brezhonek er vro. Benjamin Bouard 'neus goulennet o ali gant daou zen bet pedet disadorn : selaouomp Ninnog Louis digentañ, katennerez e Frañs 3 Breizh, ha Christian Gouerou, bet kazetenner en Ouest-France. \nHa da glevet ivez er c'heleier : \n- Cheñch prezeg a ra Israel diwar-benn ar balestinianed\n- Un uzin danvez tarzh a zo tarzhet disadorn e Serbia\n- Kendec'hel a ra ar c'houlzad kabaliñ evit an dilennadegoù prezidant e Frañs\n- Sportoù"
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85446",
-    "titre": "Keleier ar vro d'ar Gwener 11 a viz An Azvent 2026",
-    "date": "2026-12-11T08:21:39+00:00",
-    "audio": "https://api.radios.bzh/assets/39be3ae3-85f5-4a5f-a844-baf0c33a0ca3.mp3",
-    "duree": null,
-    "texte": "Kinniget eo bet an doereioù get Aodren Trehin ar mintin-mañ.\nAr sizhun baset e oa bet embannet un enklask get ar gelaouenn Splann diàr-benn ar feulsterioù seksel er bagadoù.\nKaoz a oa enni a feulsterioù a zo bet e Bagad Gwened. Tro he doa bet Enora Molac da c'houlenn o soñj àr an enklask-se get daou soner, Alex hag Ider e pad an Trañsmusicales. Penaos e oa bet degemeret an enklask gete ? Respont doc'h mikro Enora Molac a radio BOA.\nBerzh en doa graet ur seurt sonadeg ar bagad en Transmusicales disadorn daoust da enklask Splann. Tapet en doa ar pennsoner, Etienne Chouzier ar gaoz àr al leurenn evit burutellat ar feulsterioù seksel hag an tu dehoù pellañ.\nFlorent Manaudou é ober gouren ! Biskoazh kement all !\nDaet ‘oa da Vreizh e-korf an nevez hañv an hani ‘zo bet kampion olimpek neuial da glask gouiet hiroc’h àr ar sport-se ag hon bro ni. Petra ‘zo kaoz ? Kinniget ‘zo bet ur raktres sevel ur film get ti produiñ « Le troisième oeil » da vBodadeg ar Gouren get Florent ha Laure Manaudou el tudennoù pennañ. « Joue la comme Manaudou » setu titl an abadenn.\nDiouzhtu ‘neus asantet Pauline Sellin, zo ken-brezidantez Bodadeg ar gouren anezhi, labourat àr ar raktres da lakaat he sport muiañ karet àr wel. Muioc’h geti.\nDa glevet ivez:\n-Gadi Eisenkot a zo e penn Israel e plas Benyamin Netanyahou.\n-Strollad ar re C’hlas a vota adal hiriv betek disul evit choej ma yint asambl get LFI evit en dilennadegoù ar blez é tonet.\n-Mediapart a damalla Jean-Luc Mélenchon da vout embannet skridoù enep-yuzev pe complotist àr Facebook.\n-95 klemm a zo bet savet doc’h ti-kêr Douarnenez get familhoù ar vugale skoliataet er skol Victor Hugo.\n-Un enklask publik a zo da geñver asten an uzin produiñ armoù e Pont ar veuzenn.\n-Nac’het eo bet ar rekour savet get ur c’holektif a-enep da vrasaat teuzour lastez Pondi."
    }
   ]
  },
@@ -87,20 +87,20 @@
     "texte": "durée : 00:01:54 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    },
    {
+    "id": "53f8192e-791b-439d-9579-ddd2b9785fa0",
+    "titre": "E brezhoneg - A-hed an dour, de la pluie à la mer : pourquoi les Monts d'Arrée sont \"le château d'eau\" du Finistère ?",
+    "date": "2026-12-21T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a705e5b0-9fa9-410d-ad00-61008ff47d56/27164-21.12.2026-ITEMA_24801817-2026B51954S0355-NET_29A_A524ED36-2320-4F3C-8B1D-BA56C3AEBCD4-21-805759dc5a283a98cfbaeca6980a4bca.mp3",
+    "duree": 125,
+    "texte": "durée : 00:02:05  - A-hed an dour, setu anv un heuliad reportajoù kaset gant ICI Breizh Izel a-benn kompren gwelloc'h kelc'hiad an dour er vro. Hag evit kregiñ ganti ez eomp da welet e peseurt mod e teu an dour amañ. Penaos e kouez ar glav er vro ha da belec'h ez a an dour-se war-lerc'h ? \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "982b1423-6e2c-4e97-a597-14a162cde8bd",
     "titre": "E brezhoneg - Heritaj.bzg, une médiathèque en ligne pour découvrir la richesse de la culture bretonne",
     "date": "2026-12-20T06:32:00+00:00",
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/f57878e7-4839-436f-9377-bbaa2af93f2e/27164-20.12.2026-ITEMA_24800694-2026B51954S0354-NET_29A_DE22A695-CD7D-4EFC-89AF-94043644BB33-21-285546566577e14e4559796c1e7e7515.mp3",
     "duree": 132,
     "texte": "durée : 00:02:12  - Emañ Kenleur o paouez reiñ lañs d'ur vediaoueg enlinenn, heritaj.bzh he anv. Warni e vez kavet dielloù a-bep-seurt hag a lak war-well pinvidigezh sevenadur hengounel Breizh, pe vije dre an dilhad, dre an dañsoù pe dre ar sonerezh. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "db960562-2d4e-4891-8485-1dab103ff647",
-    "titre": "E brezhoneg - \"C'est une étape importante\" : Morlaix, premier hôpital de Bretagne à s'engager en faveur du breton",
-    "date": "2026-12-18T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/2f6f325d-cece-48bb-aeb8-498ddd28045f/27164-18.12.2026-ITEMA_24797476-2026B51954S0352-NET_29A_0C6260EC-4CB0-4CBA-AADD-21DB11A15B38-21-33fc987fc54cb00bf4db8350e43b4df3.mp3",
-    "duree": 134,
-    "texte": "durée : 00:02:14  - Plantañ brezhoneg e Ospital Montroulez 'vez graet gant ar gevredigezh Dibistig dibaoe un nebeud bloavezioù. Ha dont a ra brav gant e izili. Ken brav ken ma 'vo sinet karta Ya d'ar brezhoneg gante d'ar Gwener 18 a viz Kerzu. Ar wech kentañ eo d'un ospital sinañ ar garta-mañ. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
