@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T15:55:23.513594+00:00",
+ "maj": "2026-12-22T21:30:15.665337+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -88,7 +88,7 @@
    },
    {
     "id": "53f8192e-791b-439d-9579-ddd2b9785fa0",
-    "titre": "E brezhoneg - A-hed an dour, de la pluie à la mer : pourquoi les Monts d'Arrée sont \"le château d'eau\" du Finistère ?",
+    "titre": "E brezhoneg - De la pluie à la mer : pourquoi les Monts d'Arrée sont \"le château d'eau\" du Finistère ?",
     "date": "2026-12-21T05:35:30+00:00",
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a705e5b0-9fa9-410d-ad00-61008ff47d56/27164-21.12.2026-ITEMA_24801817-2026B51954S0355-NET_29A_A524ED36-2320-4F3C-8B1D-BA56C3AEBCD4-21-805759dc5a283a98cfbaeca6980a4bca.mp3",
     "duree": 125,
