@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T11:32:58.293361+00:00",
+ "maj": "2026-12-23T19:03:01.613650+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "a19cf114-4414-4185-913c-2d8b9789bde8",
+    "titre": "E brezhoneg - De la source à la mer : l'Elorn, une rivière stratégique pour la ressource en eau du Finistère",
+    "date": "2026-12-23T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/03d7ea73-e8d5-4a20-b8e4-8fe5c4f8f795/27164-23.12.2026-ITEMA_24803697-2026B51954S0357-NET_29A_ED549608-6383-4CB3-990D-B4F021A6417D-21-44759e475df1012952f19150b7d80b99.mp3",
+    "duree": 139,
+    "texte": "durée : 00:02:19  - Sec'h tre eo bet an amzer er bloaz-mañ, e-giz ma n'oa ket bet er vro morse. Ken sec'h hag ez eus bet un diouer a zour e-pad mizioù. Setu perak e lakaomp ar gaoz war kelc'hiad an dour e Breizh. Hiziv emaomp o vont da Venez Are, lec'h m'emañ an Elorn. Ha stanket eo hent ar stêr e lenn an Drenneg. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "aea8a0ec-7242-44ad-8460-fceb0588274a",
     "titre": "Keleier : Ar reportaj",
     "date": "2026-12-22T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a705e5b0-9fa9-410d-ad00-61008ff47d56/27164-21.12.2026-ITEMA_24801817-2026B51954S0355-NET_29A_A524ED36-2320-4F3C-8B1D-BA56C3AEBCD4-21-805759dc5a283a98cfbaeca6980a4bca.mp3",
     "duree": 125,
     "texte": "durée : 00:02:05  - A-hed an dour, setu anv un heuliad reportajoù kaset gant ICI Breizh Izel a-benn kompren gwelloc'h kelc'hiad an dour er vro. Hag evit kregiñ ganti ez eomp da welet e peseurt mod e teu an dour amañ. Penaos e kouez ar glav er vro ha da belec'h ez a an dour-se war-lerc'h ? \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "982b1423-6e2c-4e97-a597-14a162cde8bd",
-    "titre": "E brezhoneg - Heritaj.bzg, une médiathèque en ligne pour découvrir la richesse de la culture bretonne",
-    "date": "2026-12-20T06:32:00+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/f57878e7-4839-436f-9377-bbaa2af93f2e/27164-20.12.2026-ITEMA_24800694-2026B51954S0354-NET_29A_DE22A695-CD7D-4EFC-89AF-94043644BB33-21-285546566577e14e4559796c1e7e7515.mp3",
-    "duree": 132,
-    "texte": "durée : 00:02:12  - Emañ Kenleur o paouez reiñ lañs d'ur vediaoueg enlinenn, heritaj.bzh he anv. Warni e vez kavet dielloù a-bep-seurt hag a lak war-well pinvidigezh sevenadur hengounel Breizh, pe vije dre an dilhad, dre an dañsoù pe dre ar sonerezh. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
