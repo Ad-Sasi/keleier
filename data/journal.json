@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T00:26:37.405477+00:00",
+ "maj": "2026-12-24T08:55:47.862442+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -25,6 +25,14 @@
  "journal": {
   "nom": "Keleier ar Vro",
   "episodes": [
+   {
+    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85816",
+    "titre": "Keleier ar vro d'ar Yaou 24 a viz Kerdu 2026",
+    "date": "2026-12-24T08:29:54+00:00",
+    "audio": "https://api.radios.bzh/assets/9758a14f-e597-4516-8a07-40f2ddd34cfa.mp3",
+    "duree": null,
+    "texte": "Embannet eo bet ar c'heleier gant Erwan Blanchard\nGanet eo bet Awenn 'ba ched Lenaig Salaun!\nGanet eo bet ar paotrig Awenn ‘ba ched zo dalc’het gant Lenaig Salaun ‘ba Lannurvan ! Tri ugent vloaz zo ne oa ganet babig ebet ‘bar gumun zo stag ouzh Landerne. Gwenaelle, mamm Awenn, eo ‘ni ‘neus divizet dont da Lannurvan evit gwilioudiñ kar o chom war enez Eusa emañ. Ur sapre souezhadenn ‘oa bet evit Lenaïg e penn kentañ miz Kerdu. Muioc’h gant Lenaig Salaun zo penn ar ched Penn bran ‘ba Lannurvan… Emañ gant Erwan Blanchard.\n50 vloaz eo marvet Yann-Kel Kernalegenn\n50 vlez zo, en noziad etre an 29 hag an 30 a viz Gwenholon 1976 e oa marv Yann-Kel Kernalegenn, ezel ag an FLB, talbenn dieubidigezh Breizh. E Dineol, chouk da Gastellin e oa degouezhet ur gwallzarvoud get un darzhadenn e oa é aoziñ a-enep un dachenn arme a vehe staliet er vro. Ouzhpenn da vout ur stoumer evit ar yezh hag an dizalc’hidigezh, e oa ivez troet Yann-Kel Kernalgenn àr ar sindikalouriezh hag ar bolitikerezh dre vras. Disadorn e oa bet aozet ur lid-enoriñ tro-dro d’e bez e berred Kerefeuteun e Kemper. Un 20 den bennak a oa daet, dreist-holl tud kar ha mignoneg, met un nebeudig a stourmerion ivez. Ur reportaj gant Aodren Tréhin.\nHa da selaou ouhzpenn 'bar c'heleier:\nD'an 11 ha d'ar 25 a viz Ebrel 'vo dalc'het an dilennadegoù Prezidant Republik Frañs\nDejan Soskic zo bet anvet ministr kentañ Serbia\nMuioc'h 'vit 600 000 labourer tibetan zo bet kaset da labourat 'ba uzinoù 'ba Sina\nEus Gwenrann e loc'ho ar Redadeg e miz Ebrel 2028!\nUS Konk-Kerne-PSG: war dachenn Roudourou 'ba Gwengamp 'vo c'hoariet ar match"
+   },
    {
     "id": "https://radio-boa.bzh/fr/radio-breizh/1/85757",
     "titre": "Keleier ar vro d'ar Merc'her 23 a viz Genver 2026",
@@ -64,14 +72,6 @@
     "audio": "https://api.radios.bzh/assets/e9c55683-9495-49a3-b543-7ee430d32a9d.mp3",
     "duree": null,
     "texte": "Kinniget eo bet ar c'heleier get Aodren Trehin ar mintin-mañ. \nUn donezon dic'hortoz a oa bet resevet get ar gevredigezh Breizh Vev e miz Gwenholon.\nDivizet o deus breudeur ha c'hoarezed ar familh L'Haridon e Kastellin profañ koad ar familh d'ar gevredigezh ; e lec'h lodennañ o herezh etreze hag o heritourien da c'houde. Stok d'ar c'hafe Run ar Puñs emañ an dachenn ; ha diskenn a ra betek kanol Naoned-Brest. Ur jestr evit gwareziñ an endro eo, eme Yann-Vari, unan a breudeur ar familh a oa bet aterset get Metig Jakez-Vargas.\nKaoz a vez kalzig a Groñvel er mare-mañ !\nMeur a wezh hon eus bet digarez da gontañ deoc'h ag ar reuz ‘zo bet en-dro da vaengleuz an embregerezh Imerys, met un afer ‘rall a zo bet lakaet àr-wel n'eus ket pell zo get ar media enklask Splann.\nE penn-kentañ miz Du e oa bet roet da ouiet get ar c'hooperativ labour-douar Eureden e oa sañset da vout berniet e Groñvel kantadoù a donioù had mais bet tretet get ur pestisid a zo « korit » e anv. Met savet eo an implijidi a-enep hag a-benn ar fin 'neus divizet pennoù-bras Eureden da vonet àr-gil.\nJuliette Cabaço-Roger, kazetennerez er media enklask Splann! a oe bet aterset get Benjamin Bouard.\nAr pennad enklask en he fezh a c'heller lenn dre lec’hienn internet Splann!\nDa glevet ivez er c'heleir:\n-Gellet a rahe bout avañset an dilennadegoù prezidant.ez ag ur sizhun.\n-Marse 'vo gouiet hiriv ma chomay Marine Le Pen àr ar renk evit bout prezidantez e 2027.\n-Ar merdeour Kevin Escoffier 'zo bet kondaonet da 2 vlez toull-bac'h get goursez get lezvarn An Oriant.\n-Kumuniezh kumunioù ar Roue Morvan a faota dezhi chañch he anv touristel.\n-Ehanet eo ar raktres thalasso en Arvor e-tal an Oriant get ar prefed a-gaoz d’an diover a zour.\n-Distrujet eo bet skeudennaoueg liseidi Kerichen e Brest ha liseisi Diwan Karaez get ar polis."
-   },
-   {
-    "id": "https://radio-boa.bzh/fr/radio-breizh/1/85553",
-    "titre": "Keleier ar vro d'ar Meurzh 15 a viz Kerzu 2026",
-    "date": "2026-12-15T08:58:09+00:00",
-    "audio": "https://api.radios.bzh/assets/db5c74a3-eb7e-46d0-a184-d479d6e19d36.mp3",
-    "duree": null,
-    "texte": "Embannet eo bet ar c'heleier gant Anton Burel\nUr film diwar-benn Skol Larruen\nSkol Larruen, e-kichen Rostrenenn, a zo hanterkant a vugale enni. Bugale deus Larruen evel-just ha lod all c'hoazh deus ar parrezioù tro-war-dro. Er c'hornig-bro-se n'eus nemet e Larruen, koulz lâret, e vez kinniget klasoù divyezhek, galleg ha brezhoneg, d'an dud. Ha plijadur a vo er skol hiziv avat : ur film a vo troe, gant ar videast amatour Olivier Caillebot, evit kontañ istor ar skol ha kompren peseurt cheñchamañchoù zo bet abaoe hanterkant vloaz 'zo, pe ouzhpenn. Evit an dra-se 'zo bet pedet ur bern tud da zont da gaozeal dirak e gamera. Selaouomp Jilao Coffornic, mestr-skol e skol Larruen.\nUr pennad-kaoz gant Benjamin Bouard\nUr bennoberenn deus lennegezh ar bed a zo bremañ e brezhoneg !\nAï mare an azvent ha setu ar mare evit an dud da glask profoù Nedeleg da c’houlenn, ha perak pas levrioù e Brezhoneg ? Aï omp ba mare pouezusañ evit an embannerien, etre Saloñs Karaez ha Nedeleg e vez gwerzhet un tamm mat deus al levrioù brezhoneg gwerzhet bep bloaz. Evit sikour ac’hanoc’h ha gouzout peseurt levr zo bet embannet ar bloaz-mañ e oa bet embannet Katalog Nedeleg 2026 gant Kuzul ar Brezhoneg a c’hell an nen kavout war e lec’hienn, [brezhoneg.org] (http://brezhoneg.org) . E-mesk al levrioù embannet da vare mare al levrioù neunt graet trouz ‘heus Un den kozh a lenne romantoù Karantez gant Luis Sepulveda. Ur bennoberenn deus lennegezh ar bed skrivet gant ur skrivagner a vro Chile lakaet e brezhoneg gant Fulup Kloareg. Deuet e oa da gomz deus e levr gant izili bodad lenn lenn a-stroll e Roazhon sizhun zo, selaouomp anezhañ diouzhtu o tisplegañ deomp petra neus desachet anezhañ ha roet ar c’hoant dezhañ treiñ al levr-mañ e brezhoneg\nUr pennad-kaoz gant Anton Burel\nHa da glevet ivez er c'heleier :\nEmvod uhel ar G20 e Florida (SUA)\nKeloù deus ar gwalldaol faskour e Milwaukee (SUA)\nPeseurt chenchamant evit pobl Balestina gant gouarnamant nevez Gadi Eisenkot ?\nCheñchamantoù a zo e penn Stad Roazhon"
    }
   ]
  },
