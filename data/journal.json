@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T06:13:09.660868+00:00",
+ "maj": "2026-12-25T13:58:25.004296+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -96,11 +96,11 @@
    },
    {
     "id": "aea8a0ec-7242-44ad-8460-fceb0588274a",
-    "titre": "Keleier : Ar reportaj",
+    "titre": "E brezhoneg - De la pluie à la mer : les tourbières sont comme des éponges",
     "date": "2026-12-22T05:35:30+00:00",
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/64a164ea-7f47-4494-8bc8-e82f0f546719/27164-22.12.2026-ITEMA_24802260-2026B51954S0356-NET_29A_200393D1-416B-4545-90E5-20F2E5AECB2F-21-ea1586e66e84c98f1d8d11e0454197ba.mp3",
     "duree": 114,
-    "texte": "durée : 00:01:54 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+    "texte": "durée : 00:01:54  - Un heuliad reportajoù war an dour 'vez skignet ganeomp a-hed div sizhun diwezhañ ar bloaz. Goude bezañ bet lakaet ar gaoz war degouezh an dour ez eomp da Venez Are, kostez Sant Riwal. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
