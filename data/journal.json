@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T23:00:14.916224+00:00",
+ "maj": "2026-12-25T06:13:09.660868+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "98bbc7a5-eb70-48b5-b576-8fd49b00ab7e",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-12-25T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/430d1391-2fd6-4591-8169-c96a1ff19d85/27164-25.12.2026-ITEMA_24806627-2026B51954S0359-NET_29A_16161B92-BA57-4403-8F9B-065FA4BCA578-21-4814f9608bd8bc6d906c8ef023f40b8f.mp3",
+    "duree": 140,
+    "texte": "durée : 00:02:20 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "a19cf114-4414-4185-913c-2d8b9789bde8",
     "titre": "E brezhoneg - De la source à la mer : l'Elorn, une rivière stratégique pour la ressource en eau du Finistère",
     "date": "2026-12-23T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/64a164ea-7f47-4494-8bc8-e82f0f546719/27164-22.12.2026-ITEMA_24802260-2026B51954S0356-NET_29A_200393D1-416B-4545-90E5-20F2E5AECB2F-21-ea1586e66e84c98f1d8d11e0454197ba.mp3",
     "duree": 114,
     "texte": "durée : 00:01:54 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "53f8192e-791b-439d-9579-ddd2b9785fa0",
-    "titre": "E brezhoneg - De la pluie à la mer : pourquoi les Monts d'Arrée sont \"le château d'eau\" du Finistère ?",
-    "date": "2026-12-21T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/a705e5b0-9fa9-410d-ad00-61008ff47d56/27164-21.12.2026-ITEMA_24801817-2026B51954S0355-NET_29A_A524ED36-2320-4F3C-8B1D-BA56C3AEBCD4-21-805759dc5a283a98cfbaeca6980a4bca.mp3",
-    "duree": 125,
-    "texte": "durée : 00:02:05  - A-hed an dour, setu anv un heuliad reportajoù kaset gant ICI Breizh Izel a-benn kompren gwelloc'h kelc'hiad an dour er vro. Hag evit kregiñ ganti ez eomp da welet e peseurt mod e teu an dour amañ. Penaos e kouez ar glav er vro ha da belec'h ez a an dour-se war-lerc'h ? \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
