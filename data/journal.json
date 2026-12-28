@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T23:58:40.545563+00:00",
+ "maj": "2026-12-28T06:47:12.528318+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "4c763f98-a8d3-44a5-8a69-a6c6219378a3",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-12-28T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/745e994e-bebe-4897-a5aa-f3c63536d593/27164-28.12.2026-ITEMA_24810241-2026B51954S0362-NET_29A_21E6180F-44D9-4E41-B66C-BED6E5117A8F-21-df9ccd3604df34a1d1cd3e78c46f1699.mp3",
+    "duree": 142,
+    "texte": "durée : 00:02:22 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "f40fbf9b-5b48-4c04-9fbc-b6df343d42b8",
     "titre": "Keleier : Ar reportaj",
     "date": "2026-12-27T06:32:00+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/430d1391-2fd6-4591-8169-c96a1ff19d85/27164-25.12.2026-ITEMA_24806627-2026B51954S0359-NET_29A_16161B92-BA57-4403-8F9B-065FA4BCA578-21-4814f9608bd8bc6d906c8ef023f40b8f.mp3",
     "duree": 140,
     "texte": "durée : 00:02:20 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "a19cf114-4414-4185-913c-2d8b9789bde8",
-    "titre": "E brezhoneg - De la source à la mer : l'Elorn, une rivière stratégique pour la ressource en eau du Finistère",
-    "date": "2026-12-23T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/03d7ea73-e8d5-4a20-b8e4-8fe5c4f8f795/27164-23.12.2026-ITEMA_24803697-2026B51954S0357-NET_29A_ED549608-6383-4CB3-990D-B4F021A6417D-21-44759e475df1012952f19150b7d80b99.mp3",
-    "duree": 139,
-    "texte": "durée : 00:02:19  - Sec'h tre eo bet an amzer er bloaz-mañ, e-giz ma n'oa ket bet er vro morse. Ken sec'h hag ez eus bet un diouer a zour e-pad mizioù. Setu perak e lakaomp ar gaoz war kelc'hiad an dour e Breizh. Hiziv emaomp o vont da Venez Are, lec'h m'emañ an Elorn. Ha stanket eo hent ar stêr e lenn an Drenneg. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
