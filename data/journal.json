@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:05:11.932068+00:00",
+ "maj": "2026-12-31T09:30:29.606214+00:00",
  "radios": [
   {
    "nom": "Arvorig FM",
@@ -79,6 +79,14 @@
   "nom": "Keleier : Ar reportaj",
   "episodes": [
    {
+    "id": "9fcbe91d-95c4-4858-8518-af6ad6d23fe2",
+    "titre": "Keleier : Ar reportaj",
+    "date": "2026-12-31T05:35:30+00:00",
+    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/d8141169-1d2e-4f26-bdd5-500462b766c3/27164-31.12.2026-ITEMA_24813216-2026B51954S0365-NET_29A_9BF609A7-6250-4403-8BD7-CD88648C376D-21-be2b7ccceced9e5ee95257fc237075f9.mp3",
+    "duree": 153,
+    "texte": "durée : 00:02:33 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
+   },
+   {
     "id": "f4f087a0-d73f-44dc-a9b4-ea32a95dc59b",
     "titre": "Keleier : Ar reportaj",
     "date": "2026-12-30T05:35:30+00:00",
@@ -93,14 +101,6 @@
     "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/e3791688-18a4-429b-8471-7bbba0a9a0fe/27164-29.12.2026-ITEMA_24810680-2026B51954S0363-NET_29A_87AB1EE2-6C0D-4A62-AD2A-28640BE88CB3-21-ff33e9a51d1c5fc7ce889cc0c0baf676.mp3",
     "duree": 151,
     "texte": "durée : 00:02:31 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
-   },
-   {
-    "id": "4c763f98-a8d3-44a5-8a69-a6c6219378a3",
-    "titre": "Keleier : Ar reportaj",
-    "date": "2026-12-28T05:35:30+00:00",
-    "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/32beb1b2-5d83-4b54-9e2c-0ac886ef7b94/745e994e-bebe-4897-a5aa-f3c63536d593/27164-28.12.2026-ITEMA_24810241-2026B51954S0362-NET_29A_21E6180F-44D9-4E41-B66C-BED6E5117A8F-21-df9ccd3604df34a1d1cd3e78c46f1699.mp3",
-    "duree": 142,
-    "texte": "durée : 00:02:22 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France"
    }
   ]
  }
